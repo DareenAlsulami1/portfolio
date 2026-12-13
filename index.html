@@ -1,561 +1,2059 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dareen Al-Sulami portfolio</title>
-<meta name="claude:search" content="A bilingual English and Arabic personal portfolio for a full-stack software engineer. Visitors switch language, flip through a small code window, filter projects by category or technology, open project details with an image gallery, run an animated workflow comparison, and copy contact details. It is a clean white editorial design with a large soft serif name, blue and coral accents, an orbit line with a sparkle circling the name, soft purple waves, simple floating shapes and a scroll progress ring. Also known as a developer portfolio, personal site or online resume.">
-<meta name="description" content="Dareen Al-Sulami, Full-Stack Software Engineer. Government platforms, REST APIs, workflow automation and data systems with Python, Django, TypeScript, Next.js and React.">
-<meta property="og:title" content="Dareen Al-Sulami · Full-Stack Software Engineer">
-<meta property="og:description" content="Government platforms, REST APIs, workflow automation and data systems.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><ellipse cx='19' cy='21' rx='16' ry='6' fill='none' stroke='%236b3fa0' stroke-width='2.4' transform='rotate(-22 19 21)'/><path d='M31 3.5q1.1 5.4 5.5 6.5q-4.4 1.1-5.5 6.5q-1.1-5.4-5.5-6.5q4.4-1.1 5.5-6.5z' fill='%236b3fa0'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--mix:100%;
---bg:light-dark(#ffffff,#100d16);--ink:light-dark(#1f1729,#f3eff8);--soft:light-dark(#646a7d,#a3a9bc);
---card:light-dark(#f7f4fb,#1a1622);--line:light-dark(#ebe5f2,#2c2637);
---sky:light-dark(#6b3fa0,#c7a6f2);--skys:light-dark(#f3eafc,#251a36);--coral:#ff6a45;--sun:#ffc23d;
---btn:light-dark(#3d2459,#f3eff8);--btnt:light-dark(#fff,#2a1940);
---disp:Fraunces,Georgia,serif;--body:Inter,system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light;--mix:100%}:root[data-theme=dark]{color-scheme:dark;--mix:18%}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--mix:18%}}
-html[lang=ar]{--disp:"Reem Kufi",serif;--body:"IBM Plex Sans Arabic",Tahoma,sans-serif}
-html[lang=en] .ar,html[lang=ar] .en{display:none}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--body);overflow-x:clip}
-h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05;margin:0}
-html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-weight:700;line-height:1.35}
-h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.01em}
-h3{font-size:clamp(23px,2.4vw,28px);font-weight:600}
-p{margin:0 0 12px}
-a{color:inherit}
-button{font:inherit;color:inherit}
-.band{padding-block:clamp(56px,7vw,110px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.center{text-align:center}
-.label{display:inline-flex;align-items:center;gap:8px;color:var(--sky);font-weight:600;font-size:15px}
-.label svg{width:20px;height:20px}
-.lead{color:var(--soft);font-size:17px;max-width:58ch;margin:14px auto 36px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font:500 16px var(--body);text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s}
-.btn.p{background:var(--btn);color:var(--btnt)}
-.btn.s{background:var(--card);color:var(--ink)}
-.btn.k{background:var(--sky);color:#fff}
-.btn:hover{transform:translateY(-2px)}
-:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:12px}
-.g{position:absolute;pointer-events:none;transition:transform .4s ease-out}
-.g svg{display:block;width:100%;height:auto}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#100d16">
+  <title>Dareen Al-Sulami portfolio</title>
+  <meta name="claude:search"
+    content="A bilingual English and Arabic personal portfolio for a full-stack software engineer. Visitors switch language, flip through a small code window, filter projects by category or technology, open project details with an image gallery, run an animated workflow comparison, and copy contact details. It is a clean white editorial design with a large soft serif name, blue and coral accents, an orbit line with a sparkle circling the name, soft purple waves, simple floating shapes and a scroll progress ring. Also known as a developer portfolio, personal site or online resume.">
+  <meta name="description"
+    content="Dareen Al-Sulami, Full-Stack Software Engineer. Government platforms, REST APIs, workflow automation and data systems with Python, Django, TypeScript, Next.js and React.">
+  <meta property="og:title" content="Dareen Al-Sulami · Full-Stack Software Engineer">
+  <meta property="og:description" content="Government platforms, REST APIs, workflow automation and data systems.">
+  <meta property="og:type" content="website">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><ellipse cx='19' cy='21' rx='16' ry='6' fill='none' stroke='%236b3fa0' stroke-width='2.4' transform='rotate(-22 19 21)'/><path d='M31 3.5q1.1 5.4 5.5 6.5q-4.4 1.1-5.5 6.5q-1.1-5.4-5.5-6.5q4.4-1.1 5.5-6.5z' fill='%236b3fa0'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --mix: 18%;
+      --bg: light-dark(#ffffff, #100d16);
+      --ink: light-dark(#1f1729, #f3eff8);
+      --soft: light-dark(#646a7d, #a3a9bc);
+      --card: light-dark(#f7f4fb, #1a1622);
+      --line: light-dark(#ebe5f2, #2c2637);
+      --sky: light-dark(#6b3fa0, #c7a6f2);
+      --skys: light-dark(#f3eafc, #251a36);
+      --coral: #ff6a45;
+      --sun: #ffc23d;
+      --btn: light-dark(#3d2459, #f3eff8);
+      --btnt: light-dark(#fff, #2a1940);
+      --disp: Fraunces, Georgia, serif;
+      --body: Inter, system-ui, sans-serif
+    }
 
-/* progress ring */
-.ring{position:fixed;inset-inline-end:18px;bottom:22px;z-index:11;width:52px;height:52px;display:none;place-items:center;background:var(--bg);border-radius:50%;box-shadow:0 6px 20px #1f0f331a}
-.ring svg{position:absolute;inset:4px;width:44px;height:44px}
-.ring span{position:relative;font:600 11px Inter,sans-serif}
-.mono{display:block;width:36px;height:36px;flex:none}
-.dot{width:10px;height:10px;border-radius:3px;background:var(--coral);transform:rotate(45deg);display:inline-block}
-.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);padding-bottom:8px;overflow:hidden}
-.tabs button{border:0;background:none;border-radius:8px;padding:5px 10px;font:500 12px ui-monospace,Menlo,monospace;color:var(--soft);cursor:pointer;min-height:30px;white-space:nowrap}
-.tabs button[aria-selected=true]{background:var(--skys);color:var(--ink)}
-.ui pre{margin:0;font:clamp(11px,1.5vw,13.5px)/1.6 ui-monospace,Menlo,monospace;white-space:pre;overflow:hidden;color:var(--ink)}
-.ui pre .k{color:var(--sky)}.ui pre .n{color:#1f9d63}.ui pre .s{color:#d9532f}.ui pre .c{color:var(--soft)}
-.cur{display:inline-block;width:.55em;height:1.1em;background:var(--sky);vertical-align:-.2em;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
+    /* the site is always dark */
+    :root[data-theme] {
+      color-scheme: dark;
+      --mix: 18%
+    }
 
-/* nav */
-nav{position:sticky;top:12px;z-index:10;padding-inline:max(5vw,12px)}
-nav .wrap{display:flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;padding-block:6px;padding-inline:16px 6px;box-shadow:0 10px 30px #1f0f330f}
-.logo{display:flex;align-items:center;gap:8px;font:600 22px var(--disp);text-decoration:none;margin-inline-end:auto;white-space:nowrap}
-.logo svg{width:26px;height:26px}
-.links{display:flex;overflow-x:auto}
-.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:12px;color:var(--soft);font-size:15px}
-.links a:hover{color:var(--ink);background:var(--card)}
-#lang,nav .btn.p{min-height:44px;padding:0 16px;font-size:15px}
+    html[lang=ar] {
+      --disp: "Reem Kufi", serif;
+      --body: "IBM Plex Sans Arabic", Tahoma, sans-serif
+    }
 
-/* hero */
-.hero{position:relative;padding-top:clamp(36px,5vw,64px);text-align:center;overflow:hidden}
-.arch img{display:block;width:100%;height:100%;object-fit:cover}
-.arch{position:relative;max-width:560px;margin:0 auto;aspect-ratio:16/10;border-radius:300px 300px 28px 28px;overflow:hidden;background:linear-gradient(180deg,var(--skys),color-mix(in srgb,var(--sky) 18%,var(--bg)));transition:transform .4s ease-out}
-.name{position:relative;margin-top:.1em;font-size:clamp(70px,13.5vw,172px);line-height:.92;font-weight:400;letter-spacing:-.02em}
-.name .first{color:var(--sky);display:block;font-style:italic;position:relative;width:max-content;margin-inline:auto;padding-inline:.12em}
-.orbit{position:absolute;left:-10%;top:-14%;width:120%;height:128%;overflow:visible;pointer-events:none}
-.waves{position:absolute;left:0;right:0;bottom:0;width:100%;height:34%;pointer-events:none}
-.hero .wrap{position:relative;z-index:1}
-.name .last{display:block;font-size:.48em;margin-top:.06em;font-style:normal}
-html[lang=ar] .name{margin-top:0;font-size:clamp(64px,11vw,140px);line-height:1.15;letter-spacing:0}
-html[lang=ar] .name .first{font-style:normal}
-html[lang=ar] .name .last{font-size:.5em;margin-top:-.08em}
-.rot{font-size:clamp(19px,2.2vw,24px);color:var(--soft);margin-top:18px;font-family:var(--disp)}
-.rot b{color:var(--ink);font-weight:600;display:inline-block;transition:opacity .25s,transform .25s}
-.rot b.out{opacity:0;transform:translateY(8px)}
-.hero .cta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:26px}
-.badge{position:absolute;inset-inline-end:max(7vw,10px);top:44%;width:104px;height:104px;display:grid;place-items:center;text-align:center;color:#fff;font:600 12px/1.15 var(--body)}
-.badge svg{position:absolute;inset:0;width:100%;height:100%}
-.badge .rays{transform-origin:50% 50%;animation:spin 16s linear infinite}
-.badge div{position:relative}
-.badge b{display:block;font:600 24px Fraunces,serif}
-@keyframes spin{to{transform:rotate(360deg)}}
-.where{display:inline-flex;align-items:center;gap:8px;color:var(--soft);font-size:15px;margin-bottom:22px}
-.where i{width:8px;height:8px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px #2fbf7126}
+    html[lang=en] .ar,
+    html[lang=ar] .en {
+      display: none
+    }
 
-/* hero dashboard demo */
-.ui{position:absolute;inset:22% 9% -6%;background:var(--bg);border-radius:18px 18px 0 0;box-shadow:0 24px 50px #4a237824;padding:14px;display:grid;gap:10px;align-content:start;text-align:left;direction:ltr}
-.cities{display:flex;gap:6px;flex-wrap:wrap}
-.cities button{border:0;background:var(--card);border-radius:10px;padding:6px 12px;font:500 13px Inter,sans-serif;cursor:pointer;min-height:32px}
-.cities button[aria-pressed=true]{background:var(--sky);color:#fff}
-.now{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
-.now .ic{width:clamp(44px,8vw,64px)}
-.temp{font:600 clamp(30px,5.4vw,48px)/1 Fraunces,serif}
-.ui small{display:block;color:var(--soft);font-size:12px}
-#spark{width:100%;height:auto;display:block}
-.demo{position:absolute;bottom:8px;right:12px;font-size:11px;color:var(--soft)}
+    * {
+      box-sizing: border-box;
+      min-width: 0
+    }
 
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;text-align:start;margin:40px 0}
-.intro p{color:var(--soft);font-size:18px;margin:0}
-.intro .ui{position:relative;inset:auto;border-radius:18px;min-height:210px;box-shadow:0 18px 44px #4a237818;border:1px solid var(--line)}
-@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
-/* statement */
-.state{font-size:clamp(34px,5.6vw,66px);max-width:16ch;margin:0 auto;line-height:1.12;font-weight:400}
-html[lang=ar] .state{max-width:17ch;line-height:1.5}
-.state em{font-style:italic;color:var(--sky);position:relative;white-space:nowrap}
-html[lang=ar] .state em{font-style:normal}
-.state em::after{content:"";position:absolute;inset-inline:0;bottom:-.04em;height:.14em;border-radius:1em;background:var(--sun);z-index:-1}
-.tag{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;font:600 15px var(--body);background:var(--coral);color:#fff;border-radius:12px;padding:6px 12px;white-space:nowrap;line-height:1.4;transform:rotate(-3deg)}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 96px
+    }
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px}
-.stats div{padding:22px 16px;text-align:center;background:var(--card);border-radius:20px}
-.stats strong{display:block;font:600 clamp(28px,3.4vw,40px)/1.15 Fraunces,serif;white-space:nowrap;direction:ltr}
-.stats div:first-child{background:var(--coral);color:#fff}
-.stats div:first-child span{color:#ffe7df}
-.stats span{color:var(--soft);font-size:14px}
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.65 var(--body);
+      overflow-x: clip
+    }
 
-/* projects */
-.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
-.filters button{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:0 16px;min-height:44px;cursor:pointer;font-size:15px}
-.filters button[aria-pressed=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
-#techf{display:none;background:var(--skys);border-color:transparent;color:var(--ink)}
-#techf.on{display:inline-flex;align-items:center;gap:6px}
-.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;text-align:start}
-.card{grid-column:span 2;background:var(--card);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #4a237814}
-.card.w6{grid-column:span 6}.card.w3{grid-column:span 3}
-.grid.f .card{grid-column:span 3}.grid.f .card.w6{grid-column:span 6}
-.card[hidden]{display:none}
-.shot{aspect-ratio:16/9;display:grid;place-items:end center;padding:20px 20px 0;overflow:hidden}
-.card.w6 .shot{aspect-ratio:auto;min-height:230px}
-.shot>*{transition:transform .35s}
-.card:hover .shot>*{transform:translateY(-6px)}
-.body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
-.meta{font-size:14px;color:var(--soft)}
-.body p{color:var(--soft);margin:0}
-.res{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:var(--bg);border-radius:10px;padding:6px 12px;font-size:14px;font-weight:500}
-.res b{color:var(--coral)}
-.foot{display:flex;align-items:flex-end;gap:10px;margin-top:auto;padding-top:6px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;flex:1}
-.tags span{background:var(--bg);border-radius:8px;padding:3px 10px;font:500 13px Inter,sans-serif;direction:ltr}
-.more{flex:none;border:0;background:var(--btn);color:var(--btnt);border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer;font-size:14px;font-weight:500}
-/* mock screens */
-.win{width:min(100%,560px);background:var(--bg);border-radius:14px 14px 0 0;box-shadow:0 14px 40px #4a237814;padding:12px;display:grid;gap:8px;direction:ltr}
-.dots{display:flex;gap:5px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.dots i:first-child{background:var(--coral)}
-.r{display:flex;gap:6px;align-items:center}
-.ln{height:8px;border-radius:4px;background:var(--line);flex:1}
-.ln.a{background:var(--sky);flex:.4}
-.box{border-radius:8px;background:var(--card);min-height:40px;flex:1}
-.phone{width:130px;height:176px;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 14px 40px #4a237814;padding:10px;display:grid;gap:7px;align-content:start;direction:ltr}
-.cam{border-radius:12px;height:76px;background:#232838;position:relative;overflow:hidden}
-.cam i{position:absolute;width:12px;height:16px;border:2px solid #7fe0a8;border-radius:3px}
-.alert{border-radius:8px;background:var(--coral);color:#fff;font:600 11px Inter,sans-serif;padding:5px 7px}
-.ep{font:500 12px ui-monospace,Menlo,monospace;display:flex;gap:8px;align-items:center;color:var(--soft)}
-.ep b{font-weight:600;padding:2px 6px;border-radius:5px;color:#fff;background:#2fbf71;min-width:42px;text-align:center}
-.ep b.po{background:var(--sky)}.ep b.pu{background:#f4a340}
-/* workflow simulator */
-.sim{width:min(100%,760px);background:var(--bg);border-radius:18px 18px 0 0;box-shadow:0 14px 40px #4a237814;padding:18px;display:grid;gap:14px;direction:ltr;text-align:left}
-.steps{display:flex;gap:6px;align-items:center}
-.st{flex:1;border-radius:10px;padding:8px 4px;font:600 12px Inter,sans-serif;background:var(--card);text-align:center;color:var(--soft);transition:background .3s,color .3s;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.st.on{background:var(--sky);color:#fff}
-.arw{color:var(--soft);font-size:12px}
-.race{display:grid;gap:8px}
-.lane{display:grid;grid-template-columns:110px 1fr 64px;gap:10px;align-items:center;font-size:13px}
-.lane .tr{height:12px;border-radius:6px;background:var(--card);overflow:hidden}
-.lane .tr i{display:block;height:100%;border-radius:6px;background:#9aa3bd;width:100%}
-.lane.auto .tr i{background:var(--coral);width:0;transition:width 1.6s ease-out}
-.lane b{font:600 14px Fraunces,serif;text-align:right}
-.simrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.simrow small{color:var(--soft);font-size:13px}
+    h1,
+    h2,
+    h3 {
+      font-family: var(--disp);
+      font-weight: 400;
+      line-height: 1.05;
+      margin: 0
+    }
 
-/* stack */
-.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:start}
-.grp{background:var(--card);border-radius:22px;padding:20px}
-.grp h3{font-size:19px;margin-bottom:12px;font-family:var(--body);font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:8px;direction:ltr}
-html[dir=rtl] .chips{justify-content:flex-end}
-.chips button{display:inline-flex;align-items:center;gap:7px;border:0;background:var(--bg);border-radius:10px;min-height:38px;padding:0 12px;cursor:pointer;font:500 14px Inter,sans-serif}
-.chips button:hover{background:var(--skys)}
-.chips i{width:9px;height:9px;border-radius:3px}
-.chips sup{font-size:11px;color:var(--soft)}
+    html[lang=ar] h1,
+    html[lang=ar] h2,
+    html[lang=ar] h3 {
+      font-weight: 700;
+      line-height: 1.35
+    }
 
-/* experience */
-.xp{display:grid;gap:12px;text-align:start;max-width:900px;margin:0 auto}
-.x{background:var(--bg);border-radius:20px;overflow:hidden}
-.x button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;border:0;background:none;padding:18px 22px;cursor:pointer;text-align:start}
-.x h3{font-size:21px}
-.x .org{color:var(--soft);font-size:15px}
-.when{display:inline-flex;background:var(--skys);border-radius:8px;padding:3px 10px;font-size:13px;font-weight:500;white-space:nowrap}
-.when.now{background:var(--coral);color:#fff}
-.x .det{display:none;padding:0 22px 20px;color:var(--soft)}
-.x.open .det{display:block}
-.x .chev{transition:transform .2s;color:var(--soft)}
-.x.open .chev{transform:rotate(180deg)}
+    h2 {
+      font-size: clamp(34px, 5vw, 56px);
+      letter-spacing: -.01em
+    }
 
-/* education */
-.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;text-align:start}
-.gpa{background:var(--skys);border-radius:28px;padding:30px;position:relative;overflow:hidden}
-.gpa strong{display:block;font:600 clamp(76px,11vw,132px)/1 Fraunces,serif;color:var(--sky);direction:ltr;text-align:start}
-html[dir=rtl] .gpa strong{text-align:end}
-.gpa strong small{font-size:.3em;color:var(--soft)}
+    h3 {
+      font-size: clamp(23px, 2.4vw, 28px);
+      font-weight: 600
+    }
 
-/* contact */
-.contact{text-align:center;position:relative;overflow:hidden;background:linear-gradient(180deg,var(--bg),var(--skys))}
-.huge{font-size:clamp(44px,8vw,100px);line-height:1;font-weight:400}
-html[lang=ar] .huge{line-height:1.35}
-.huge em{color:var(--sky)}
-html[lang=ar] .huge em{font-style:normal}
-.cl{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--btn);color:var(--btnt);padding:10px 18px;border-radius:12px;font-size:15px;transition:.25s;z-index:30;pointer-events:none}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--soft);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    p {
+      margin: 0 0 12px
+    }
 
-/* gallery */
-.gal{position:relative;direction:ltr}
-.gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0}
-.gtrack::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;min-width:0;scroll-snap-align:center;margin:0;aspect-ratio:16/10;display:grid;place-items:center;padding:18px;cursor:zoom-in}
-.slide img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 12px 34px #4a237822;background:var(--bg)}
-.slide.ill{place-items:end center;padding-bottom:0;cursor:default}
-.gbtn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:color-mix(in srgb,var(--bg) 88%,transparent);box-shadow:0 6px 18px #1f0f3326;cursor:pointer;font-size:22px;color:var(--ink)}
-.gbtn:disabled{opacity:.35;cursor:default}
-.gprev{left:12px}.gnext{right:12px}
-.gexp{top:14px;transform:none;left:14px;font-size:17px;border-radius:12px}
-.gcount{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:color-mix(in srgb,var(--btn) 85%,transparent);color:var(--btnt);font:600 13px Inter,sans-serif;padding:3px 12px;border-radius:999px}
-.thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px 24px 0;direction:ltr}
-.thumbs button{flex:none;width:76px;height:52px;border-radius:10px;border:2px solid transparent;padding:0;overflow:hidden;cursor:pointer;background:var(--card);opacity:.6}
-.thumbs button[aria-current=true]{border-color:var(--sky);opacity:1}
-.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
-.gcap{margin:10px 24px 0;color:var(--soft);font-size:14px;min-height:1.4em}
-.soon{position:absolute;top:14px;left:14px;background:var(--bg);border-radius:10px;padding:4px 10px;font-size:13px;color:var(--soft)}
-dialog.full{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;background:#120c1a}
-dialog.full .dbody,dialog.full .gcap{display:none}
-dialog.full .slide{aspect-ratio:auto;height:calc(100dvh - 90px);cursor:zoom-out}
-dialog.full .thumbs{justify-content:center;padding-bottom:12px}
-dialog.full .close{background:#ffffff1f;color:#fff}dialog.full .gal{background:#120c1a!important}dialog.full .gbtn{background:#ffffff1f;color:#fff}
-/* dialog */
-dialog{border:0;padding:0;border-radius:28px;width:min(720px,calc(100% - 24px));max-height:calc(100% - 32px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px #0007}
-dialog::backdrop{background:#1f0f33a6}
-.dtop{padding:24px 24px 0;display:grid;place-items:end center;min-height:180px}
-.dbody{padding:24px 28px 28px;display:grid;gap:14px}
-.dbody h4{margin:0;font-size:14px;color:var(--soft);font-weight:600}
-.dbody ul{margin:0;padding-inline-start:20px}
-.dbody li{margin:4px 0}
-.close{z-index:3;position:absolute;top:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:12px;border:0;background:var(--bg);cursor:pointer;font-size:20px}
+    a {
+      color: inherit
+    }
 
-@media(min-width:1000px){.ring{display:grid}}
-@media(max-width:1000px){.card.w3,.card{grid-column:span 3}.card.w6,.card.last{grid-column:span 6}.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:860px){.links{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.edu{grid-template-columns:minmax(0,1fr)}.badge{width:78px;height:78px;font-size:10px;top:40%}.badge b{font-size:18px}}
-@media(max-width:700px){.grid .card,.grid.f .card{grid-column:span 6}.stack{grid-template-columns:minmax(0,1fr)}.lane{grid-template-columns:84px 1fr 52px}}
-@media(max-width:480px){nav .btn.p{display:none}.st{font-size:10px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-</style>
+    button {
+      font: inherit;
+      color: inherit
+    }
+
+    .band {
+      padding-block: clamp(56px, 7vw, 110px);
+      padding-inline: max(5vw, 16px)
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto
+    }
+
+    .center {
+      text-align: center
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--sky);
+      font-weight: 600;
+      font-size: 15px
+    }
+
+    .label svg {
+      width: 20px;
+      height: 20px
+    }
+
+    .lead {
+      color: var(--soft);
+      font-size: 17px;
+      max-width: 58ch;
+      margin: 14px auto 36px
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 14px;
+      font: 500 16px var(--body);
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform .2s, background .2s
+    }
+
+    .btn.p {
+      background: var(--btn);
+      color: var(--btnt)
+    }
+
+    .btn.s {
+      background: var(--card);
+      color: var(--ink)
+    }
+
+    .btn.k {
+      background: var(--sky);
+      color: #fff
+    }
+
+    .btn:hover {
+      transform: translateY(-2px)
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--sky);
+      outline-offset: 3px;
+      border-radius: 12px
+    }
+
+    .g {
+      position: absolute;
+      pointer-events: none;
+      transition: transform .4s ease-out
+    }
+
+    .g svg {
+      display: block;
+      width: 100%;
+      height: auto
+    }
+
+    /* progress ring */
+    .ring {
+      position: fixed;
+      inset-inline-end: 18px;
+      bottom: 22px;
+      z-index: 11;
+      width: 52px;
+      height: 52px;
+      display: none;
+      place-items: center;
+      background: var(--bg);
+      border-radius: 50%;
+      box-shadow: 0 6px 20px #1f0f331a
+    }
+
+    .ring svg {
+      position: absolute;
+      inset: 4px;
+      width: 44px;
+      height: 44px
+    }
+
+    .ring span {
+      position: relative;
+      font: 600 11px Inter, sans-serif
+    }
+
+    .mono {
+      display: block;
+      width: 36px;
+      height: 36px;
+      flex: none
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--coral);
+      transform: rotate(45deg);
+      display: inline-block
+    }
+
+    .tabs {
+      display: flex;
+      gap: 4px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 8px;
+      overflow: hidden
+    }
+
+    .tabs button {
+      border: 0;
+      background: none;
+      border-radius: 8px;
+      padding: 5px 10px;
+      font: 500 12px ui-monospace, Menlo, monospace;
+      color: var(--soft);
+      cursor: pointer;
+      min-height: 30px;
+      white-space: nowrap
+    }
+
+    .tabs button[aria-selected=true] {
+      background: var(--skys);
+      color: var(--ink)
+    }
+
+    .ui pre {
+      margin: 0;
+      font: clamp(11px, 1.5vw, 13.5px)/1.6 ui-monospace, Menlo, monospace;
+      white-space: pre;
+      overflow: hidden;
+      color: var(--ink)
+    }
+
+    .ui pre .k {
+      color: var(--sky)
+    }
+
+    .ui pre .n {
+      color: #1f9d63
+    }
+
+    .ui pre .s {
+      color: #d9532f
+    }
+
+    .ui pre .c {
+      color: var(--soft)
+    }
+
+    .cur {
+      display: inline-block;
+      width: .55em;
+      height: 1.1em;
+      background: var(--sky);
+      vertical-align: -.2em;
+      animation: blink 1s steps(1) infinite
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0
+      }
+    }
+
+    /* nav */
+    nav {
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+      padding-inline: max(5vw, 12px)
+    }
+
+    nav .wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding-block: 6px;
+      padding-inline: 16px 6px;
+      box-shadow: 0 10px 30px #1f0f330f
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font: 600 22px var(--disp);
+      text-decoration: none;
+      margin-inline-end: auto;
+      white-space: nowrap
+    }
+
+    .logo svg {
+      width: 26px;
+      height: 26px
+    }
+
+    .links {
+      display: flex;
+      overflow-x: auto
+    }
+
+    .links a {
+      flex: none;
+      text-decoration: none;
+      padding: 10px 12px;
+      border-radius: 12px;
+      color: var(--soft);
+      font-size: 15px
+    }
+
+    .links a:hover {
+      color: var(--ink);
+      background: var(--card)
+    }
+
+    #lang,
+    nav .btn.p {
+      min-height: 44px;
+      padding: 0 16px;
+      font-size: 15px
+    }
+
+    /* hero */
+    .hero {
+      position: relative;
+      padding-top: clamp(36px, 5vw, 64px);
+      text-align: center;
+      overflow: hidden
+    }
+
+    .arch img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .arch {
+      position: relative;
+      max-width: 560px;
+      margin: 0 auto;
+      aspect-ratio: 16/10;
+      border-radius: 300px 300px 28px 28px;
+      overflow: hidden;
+      background: linear-gradient(180deg, var(--skys), color-mix(in srgb, var(--sky) 18%, var(--bg)));
+      transition: transform .4s ease-out
+    }
+
+    .name {
+      position: relative;
+      margin-top: .1em;
+      font-size: clamp(70px, 13.5vw, 172px);
+      line-height: .92;
+      font-weight: 400;
+      letter-spacing: -.02em
+    }
+
+    .name .first {
+      color: var(--sky);
+      display: block;
+      font-style: italic;
+      position: relative;
+      width: max-content;
+      margin-inline: auto;
+      padding-inline: .12em
+    }
+
+    .orbit {
+      position: absolute;
+      left: -10%;
+      top: -14%;
+      width: 120%;
+      height: 128%;
+      overflow: visible;
+      pointer-events: none
+    }
+
+    .waves {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 34%;
+      pointer-events: none
+    }
+
+    .hero .wrap {
+      position: relative;
+      z-index: 1
+    }
+
+    .name .last {
+      display: block;
+      font-size: .48em;
+      margin-top: .06em;
+      font-style: normal
+    }
+
+    html[lang=ar] .name {
+      margin-top: 0;
+      font-size: clamp(64px, 11vw, 140px);
+      line-height: 1.15;
+      letter-spacing: 0
+    }
+
+    html[lang=ar] .name .first {
+      font-style: normal
+    }
+
+    html[lang=ar] .name .last {
+      font-size: .5em;
+      margin-top: -.08em
+    }
+
+    .rot {
+      font-size: clamp(19px, 2.2vw, 24px);
+      color: var(--soft);
+      margin-top: 18px;
+      font-family: var(--disp)
+    }
+
+    .rot b {
+      color: var(--ink);
+      font-weight: 600;
+      display: inline-block;
+      transition: opacity .25s, transform .25s
+    }
+
+    .rot b.out {
+      opacity: 0;
+      transform: translateY(8px)
+    }
+
+    .hero .cta {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 26px
+    }
+
+    .badge {
+      position: absolute;
+      inset-inline-end: max(7vw, 10px);
+      top: 44%;
+      width: 104px;
+      height: 104px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: #fff;
+      font: 600 12px/1.15 var(--body)
+    }
+
+    .badge svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%
+    }
+
+    .badge .rays {
+      transform-origin: 50% 50%;
+      animation: spin 16s linear infinite
+    }
+
+    .badge div {
+      position: relative
+    }
+
+    .badge b {
+      display: block;
+      font: 600 24px Fraunces, serif
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .where {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--soft);
+      font-size: 15px;
+      margin-bottom: 22px
+    }
+
+    .where i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2fbf71;
+      box-shadow: 0 0 0 4px #2fbf7126
+    }
+
+    /* hero dashboard demo */
+    .ui {
+      position: absolute;
+      inset: 22% 9% -6%;
+      background: var(--bg);
+      border-radius: 18px 18px 0 0;
+      box-shadow: 0 24px 50px #4a237824;
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+      align-content: start;
+      text-align: left;
+      direction: ltr
+    }
+
+    .cities {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap
+    }
+
+    .cities button {
+      border: 0;
+      background: var(--card);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font: 500 13px Inter, sans-serif;
+      cursor: pointer;
+      min-height: 32px
+    }
+
+    .cities button[aria-pressed=true] {
+      background: var(--sky);
+      color: #fff
+    }
+
+    .now {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 14px;
+      align-items: center
+    }
+
+    .now .ic {
+      width: clamp(44px, 8vw, 64px)
+    }
+
+    .temp {
+      font: 600 clamp(30px, 5.4vw, 48px)/1 Fraunces, serif
+    }
+
+    .ui small {
+      display: block;
+      color: var(--soft);
+      font-size: 12px
+    }
+
+    #spark {
+      width: 100%;
+      height: auto;
+      display: block
+    }
+
+    .demo {
+      position: absolute;
+      bottom: 8px;
+      right: 12px;
+      font-size: 11px;
+      color: var(--soft)
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: 28px;
+      align-items: center;
+      text-align: start;
+      margin: 40px 0
+    }
+
+    .intro p {
+      color: var(--soft);
+      font-size: 18px;
+      margin: 0
+    }
+
+    .intro .ui {
+      position: relative;
+      inset: auto;
+      border-radius: 18px;
+      min-height: 210px;
+      box-shadow: 0 18px 44px #4a237818;
+      border: 1px solid var(--line)
+    }
+
+    @media(max-width:760px) {
+      .intro {
+        grid-template-columns: minmax(0, 1fr)
+      }
+    }
+
+    /* statement */
+    .state {
+      font-size: clamp(34px, 5.6vw, 66px);
+      max-width: 16ch;
+      margin: 0 auto;
+      line-height: 1.12;
+      font-weight: 400
+    }
+
+    html[lang=ar] .state {
+      max-width: 17ch;
+      line-height: 1.5
+    }
+
+    .state em {
+      font-style: italic;
+      color: var(--sky);
+      position: relative;
+      white-space: nowrap
+    }
+
+    html[lang=ar] .state em {
+      font-style: normal
+    }
+
+    .state em::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      bottom: -.04em;
+      height: .14em;
+      border-radius: 1em;
+      background: var(--sun);
+      z-index: -1
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      vertical-align: middle;
+      font: 600 15px var(--body);
+      background: var(--coral);
+      color: #fff;
+      border-radius: 12px;
+      padding: 6px 12px;
+      white-space: nowrap;
+      line-height: 1.4;
+      transform: rotate(-3deg)
+    }
+
+    /* stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 8px
+    }
+
+    .stats div {
+      padding: 22px 16px;
+      text-align: center;
+      background: var(--card);
+      border-radius: 20px
+    }
+
+    .stats strong {
+      display: block;
+      font: 600 clamp(28px, 3.4vw, 40px)/1.15 Fraunces, serif;
+      white-space: nowrap;
+      direction: ltr
+    }
+
+    .stats div:first-child {
+      background: var(--coral);
+      color: #fff
+    }
+
+    .stats div:first-child span {
+      color: #ffe7df
+    }
+
+    .stats span {
+      color: var(--soft);
+      font-size: 14px
+    }
+
+    /* projects */
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 28px
+    }
+
+    .filters button {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 0 16px;
+      min-height: 44px;
+      cursor: pointer;
+      font-size: 15px
+    }
+
+    .filters button[aria-pressed=true] {
+      background: var(--btn);
+      color: var(--btnt);
+      border-color: var(--btn)
+    }
+
+    #techf {
+      display: none;
+      background: var(--skys);
+      border-color: transparent;
+      color: var(--ink)
+    }
+
+    #techf.on {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 20px;
+      text-align: start
+    }
+
+    .card {
+      grid-column: span 2;
+      background: var(--card);
+      border-radius: 28px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .25s, box-shadow .25s
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px #4a237814
+    }
+
+    .card.w6 {
+      grid-column: span 6
+    }
+
+    .card.w3 {
+      grid-column: span 3
+    }
+
+    .grid.f .card {
+      grid-column: span 3
+    }
+
+    .grid.f .card.w6 {
+      grid-column: span 6
+    }
+
+    .card[hidden] {
+      display: none
+    }
+
+    .shot {
+      aspect-ratio: 16/9;
+      display: grid;
+      place-items: end center;
+      padding: 20px 20px 0;
+      overflow: hidden
+    }
+
+    .card.w6 .shot {
+      aspect-ratio: auto;
+      min-height: 230px
+    }
+
+    .shot>* {
+      transition: transform .35s
+    }
+
+    .card:hover .shot>* {
+      transform: translateY(-6px)
+    }
+
+    .body {
+      padding: 20px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--soft)
+    }
+
+    .body p {
+      color: var(--soft);
+      margin: 0
+    }
+
+    .res {
+      display: inline-flex;
+      align-self: flex-start;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 14px;
+      font-weight: 500
+    }
+
+    .res b {
+      color: var(--coral)
+    }
+
+    .foot {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 6px
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      flex: 1
+    }
+
+    .tags span {
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 3px 10px;
+      font: 500 13px Inter, sans-serif;
+      direction: ltr
+    }
+
+    .more {
+      flex: none;
+      border: 0;
+      background: var(--btn);
+      color: var(--btnt);
+      border-radius: 12px;
+      min-height: 44px;
+      padding: 0 14px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500
+    }
+
+    /* mock screens */
+    .win {
+      width: min(100%, 560px);
+      background: var(--bg);
+      border-radius: 14px 14px 0 0;
+      box-shadow: 0 14px 40px #4a237814;
+      padding: 12px;
+      display: grid;
+      gap: 8px;
+      direction: ltr
+    }
+
+    .dots {
+      display: flex;
+      gap: 5px
+    }
+
+    .dots i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--line)
+    }
+
+    .dots i:first-child {
+      background: var(--coral)
+    }
+
+    .r {
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    .ln {
+      height: 8px;
+      border-radius: 4px;
+      background: var(--line);
+      flex: 1
+    }
+
+    .ln.a {
+      background: var(--sky);
+      flex: .4
+    }
+
+    .box {
+      border-radius: 8px;
+      background: var(--card);
+      min-height: 40px;
+      flex: 1
+    }
+
+    .phone {
+      width: 130px;
+      height: 176px;
+      background: var(--bg);
+      border-radius: 22px 22px 0 0;
+      box-shadow: 0 14px 40px #4a237814;
+      padding: 10px;
+      display: grid;
+      gap: 7px;
+      align-content: start;
+      direction: ltr
+    }
+
+    .cam {
+      border-radius: 12px;
+      height: 76px;
+      background: #232838;
+      position: relative;
+      overflow: hidden
+    }
+
+    .cam i {
+      position: absolute;
+      width: 12px;
+      height: 16px;
+      border: 2px solid #7fe0a8;
+      border-radius: 3px
+    }
+
+    .alert {
+      border-radius: 8px;
+      background: var(--coral);
+      color: #fff;
+      font: 600 11px Inter, sans-serif;
+      padding: 5px 7px
+    }
+
+    .ep {
+      font: 500 12px ui-monospace, Menlo, monospace;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      color: var(--soft)
+    }
+
+    .ep b {
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #fff;
+      background: #2fbf71;
+      min-width: 42px;
+      text-align: center
+    }
+
+    .ep b.po {
+      background: var(--sky)
+    }
+
+    .ep b.pu {
+      background: #f4a340
+    }
+
+    /* workflow simulator */
+    .sim {
+      width: min(100%, 760px);
+      background: var(--bg);
+      border-radius: 18px 18px 0 0;
+      box-shadow: 0 14px 40px #4a237814;
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+      direction: ltr;
+      text-align: left
+    }
+
+    .steps {
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    .st {
+      flex: 1;
+      border-radius: 10px;
+      padding: 8px 4px;
+      font: 600 12px Inter, sans-serif;
+      background: var(--card);
+      text-align: center;
+      color: var(--soft);
+      transition: background .3s, color .3s;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap
+    }
+
+    .st.on {
+      background: var(--sky);
+      color: #fff
+    }
+
+    .arw {
+      color: var(--soft);
+      font-size: 12px
+    }
+
+    .race {
+      display: grid;
+      gap: 8px
+    }
+
+    .lane {
+      display: grid;
+      grid-template-columns: 110px 1fr 64px;
+      gap: 10px;
+      align-items: center;
+      font-size: 13px
+    }
+
+    .lane .tr {
+      height: 12px;
+      border-radius: 6px;
+      background: var(--card);
+      overflow: hidden
+    }
+
+    .lane .tr i {
+      display: block;
+      height: 100%;
+      border-radius: 6px;
+      background: #9aa3bd;
+      width: 100%
+    }
+
+    .lane.auto .tr i {
+      background: var(--coral);
+      width: 0;
+      transition: width 1.6s ease-out
+    }
+
+    .lane b {
+      font: 600 14px Fraunces, serif;
+      text-align: right
+    }
+
+    .simrow {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .simrow small {
+      color: var(--soft);
+      font-size: 13px
+    }
+
+    /* stack */
+    .stack {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      text-align: start
+    }
+
+    .grp {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 20px
+    }
+
+    .grp h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+      font-family: var(--body);
+      font-weight: 600
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      direction: ltr
+    }
+
+    html[dir=rtl] .chips {
+      justify-content: flex-end
+    }
+
+    .chips button {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 0;
+      background: var(--bg);
+      border-radius: 10px;
+      min-height: 38px;
+      padding: 0 12px;
+      cursor: pointer;
+      font: 500 14px Inter, sans-serif
+    }
+
+    .chips button:hover {
+      background: var(--skys)
+    }
+
+    .chips i {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px
+    }
+
+    .chips sup {
+      font-size: 11px;
+      color: var(--soft)
+    }
+
+    /* experience */
+    .xp {
+      display: grid;
+      gap: 12px;
+      text-align: start;
+      max-width: 900px;
+      margin: 0 auto
+    }
+
+    .x {
+      background: var(--bg);
+      border-radius: 20px;
+      overflow: hidden
+    }
+
+    .x button {
+      width: 100%;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: center;
+      border: 0;
+      background: none;
+      padding: 18px 22px;
+      cursor: pointer;
+      text-align: start
+    }
+
+    .x h3 {
+      font-size: 21px
+    }
+
+    .x .org {
+      color: var(--soft);
+      font-size: 15px
+    }
+
+    .when {
+      display: inline-flex;
+      background: var(--skys);
+      border-radius: 8px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 500;
+      white-space: nowrap
+    }
+
+    .when.now {
+      background: var(--coral);
+      color: #fff
+    }
+
+    .x .det {
+      display: none;
+      padding: 0 22px 20px;
+      color: var(--soft)
+    }
+
+    .x.open .det {
+      display: block
+    }
+
+    .x .chev {
+      transition: transform .2s;
+      color: var(--soft)
+    }
+
+    .x.open .chev {
+      transform: rotate(180deg)
+    }
+
+    /* education */
+    .edu {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 20px;
+      text-align: start
+    }
+
+    .gpa {
+      background: var(--skys);
+      border-radius: 28px;
+      padding: 30px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .gpa strong {
+      display: block;
+      font: 600 clamp(76px, 11vw, 132px)/1 Fraunces, serif;
+      color: var(--sky);
+      direction: ltr;
+      text-align: start
+    }
+
+    html[dir=rtl] .gpa strong {
+      text-align: end
+    }
+
+    .gpa strong small {
+      font-size: .3em;
+      color: var(--soft)
+    }
+
+    /* contact */
+    .contact {
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, var(--bg), var(--skys))
+    }
+
+    .huge {
+      font-size: clamp(44px, 8vw, 100px);
+      line-height: 1;
+      font-weight: 400
+    }
+
+    html[lang=ar] .huge {
+      line-height: 1.35
+    }
+
+    .huge em {
+      color: var(--sky)
+    }
+
+    html[lang=ar] .huge em {
+      font-style: normal
+    }
+
+    .cl {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 20px);
+      opacity: 0;
+      background: var(--btn);
+      color: var(--btnt);
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 15px;
+      transition: .25s;
+      z-index: 30;
+      pointer-events: none
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0)
+    }
+
+    footer {
+      padding: 28px max(5vw, 16px);
+      border-top: 1px solid var(--line);
+      color: var(--soft);
+      font-size: 14px
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    /* gallery */
+    .gal {
+      position: relative;
+      direction: ltr
+    }
+
+    .gtrack {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      outline: 0
+    }
+
+    .gtrack::-webkit-scrollbar {
+      display: none
+    }
+
+    .slide {
+      flex: 0 0 100%;
+      min-width: 0;
+      scroll-snap-align: center;
+      margin: 0;
+      aspect-ratio: 16/10;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+      cursor: zoom-in
+    }
+
+    .slide img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: 0 12px 34px #4a237822;
+      background: var(--bg)
+    }
+
+    .slide.ill {
+      place-items: end center;
+      padding-bottom: 0;
+      cursor: default
+    }
+
+    .gbtn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 0;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      box-shadow: 0 6px 18px #1f0f3326;
+      cursor: pointer;
+      font-size: 22px;
+      color: var(--ink)
+    }
+
+    .gbtn:disabled {
+      opacity: .35;
+      cursor: default
+    }
+
+    .gprev {
+      left: 12px
+    }
+
+    .gnext {
+      right: 12px
+    }
+
+    .gexp {
+      top: 14px;
+      transform: none;
+      left: 14px;
+      font-size: 17px;
+      border-radius: 12px
+    }
+
+    .gcount {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: color-mix(in srgb, var(--btn) 85%, transparent);
+      color: var(--btnt);
+      font: 600 13px Inter, sans-serif;
+      padding: 3px 12px;
+      border-radius: 999px
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 12px 24px 0;
+      direction: ltr
+    }
+
+    .thumbs button {
+      flex: none;
+      width: 76px;
+      height: 52px;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      padding: 0;
+      overflow: hidden;
+      cursor: pointer;
+      background: var(--card);
+      opacity: .6
+    }
+
+    .thumbs button[aria-current=true] {
+      border-color: var(--sky);
+      opacity: 1
+    }
+
+    .thumbs img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
+    }
+
+    .gcap {
+      margin: 10px 24px 0;
+      color: var(--soft);
+      font-size: 14px;
+      min-height: 1.4em
+    }
+
+    .soon {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 4px 10px;
+      font-size: 13px;
+      color: var(--soft)
+    }
+
+    dialog.full {
+      width: 100vw;
+      max-width: 100vw;
+      height: 100dvh;
+      max-height: 100dvh;
+      border-radius: 0;
+      background: #120c1a
+    }
+
+    dialog.full .dbody,
+    dialog.full .gcap {
+      display: none
+    }
+
+    dialog.full .slide {
+      aspect-ratio: auto;
+      height: calc(100dvh - 90px);
+      cursor: zoom-out
+    }
+
+    dialog.full .thumbs {
+      justify-content: center;
+      padding-bottom: 12px
+    }
+
+    dialog.full .close {
+      background: #ffffff1f;
+      color: #fff
+    }
+
+    dialog.full .gal {
+      background: #120c1a !important
+    }
+
+    dialog.full .gbtn {
+      background: #ffffff1f;
+      color: #fff
+    }
+
+    /* dialog */
+    dialog {
+      border: 0;
+      padding: 0;
+      border-radius: 28px;
+      width: min(720px, calc(100% - 24px));
+      max-height: calc(100% - 32px);
+      background: var(--bg);
+      color: var(--ink);
+      box-shadow: 0 30px 80px #0007
+    }
+
+    dialog::backdrop {
+      background: #1f0f33a6
+    }
+
+    .dtop {
+      padding: 24px 24px 0;
+      display: grid;
+      place-items: end center;
+      min-height: 180px
+    }
+
+    .dbody {
+      padding: 24px 28px 28px;
+      display: grid;
+      gap: 14px
+    }
+
+    .dbody h4 {
+      margin: 0;
+      font-size: 14px;
+      color: var(--soft);
+      font-weight: 600
+    }
+
+    .dbody ul {
+      margin: 0;
+      padding-inline-start: 20px
+    }
+
+    .dbody li {
+      margin: 4px 0
+    }
+
+    .close {
+      z-index: 3;
+      position: absolute;
+      top: 14px;
+      inset-inline-end: 14px;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 0;
+      background: var(--bg);
+      cursor: pointer;
+      font-size: 20px
+    }
+
+    @media(min-width:1000px) {
+      .ring {
+        display: grid
+      }
+    }
+
+    @media(max-width:1000px) {
+
+      .card.w3,
+      .card {
+        grid-column: span 3
+      }
+
+      .card.w6,
+      .card.last {
+        grid-column: span 6
+      }
+
+      .stack {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+    }
+
+    @media(max-width:860px) {
+      .links {
+        display: none
+      }
+
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+
+      .edu {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .badge {
+        width: 78px;
+        height: 78px;
+        font-size: 10px;
+        top: 40%
+      }
+
+      .badge b {
+        font-size: 18px
+      }
+    }
+
+    @media(max-width:700px) {
+
+      .grid .card,
+      .grid.f .card {
+        grid-column: span 6
+      }
+
+      .stack {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .lane {
+        grid-template-columns: 84px 1fr 52px
+      }
+    }
+
+    @media(max-width:480px) {
+      nav .btn.p {
+        display: none
+      }
+
+      .st {
+        font-size: 10px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      * {
+        transition: none !important;
+        animation: none !important
+      }
+
+      html {
+        scroll-behavior: auto
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="ring" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="var(--line)" stroke-width="4"/><circle id="rbar" cx="22" cy="22" r="18" fill="none" stroke="var(--coral)" stroke-width="4" stroke-linecap="round" stroke-dasharray="113.1" stroke-dashoffset="113.1" transform="rotate(-90 22 22)"/></svg><span id="ttxt">0%</span></div>
-<div class="toast" id="toast" role="status"></div>
+  <div class="ring" aria-hidden="true"><svg viewBox="0 0 44 44">
+      <circle cx="22" cy="22" r="18" fill="none" stroke="var(--line)" stroke-width="4" />
+      <circle id="rbar" cx="22" cy="22" r="18" fill="none" stroke="var(--coral)" stroke-width="4" stroke-linecap="round"
+        stroke-dasharray="113.1" stroke-dashoffset="113.1" transform="rotate(-90 22 22)" />
+    </svg><span id="ttxt">0%</span></div>
+  <div class="toast" id="toast" role="status"></div>
 
-<nav aria-label="Main">
-  <div class="wrap">
-    <a class="logo" href="#top"><svg class="mono" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="19" cy="21" rx="16" ry="6" fill="none" stroke="var(--sky)" stroke-width="2.4" transform="rotate(-22 19 21)"/><path d="M31 3.5q1.1 5.4 5.5 6.5q-4.4 1.1-5.5 6.5q-1.1-5.4-5.5-6.5q4.4-1.1 5.5-6.5z" fill="var(--sky)"/></svg><span class="en">Dareen</span><span class="ar">دارين</span></a>
-    <div class="links">
-      <a href="#work"><span class="en">Work</span><span class="ar">أعمالي</span></a>
-      <a href="#stack"><span class="en">Stack</span><span class="ar">التقنيات</span></a>
-      <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرات</span></a>
-      <a href="#education"><span class="en">Education</span><span class="ar">التعليم</span></a>
-    </div>
-    <button class="btn s" id="lang" type="button"><span class="en">عربي</span><span class="ar">English</span></button>
-    <a class="btn p" href="#contact"><span class="en">Let's talk</span><span class="ar">تواصل معي</span></a>
-  </div>
-</nav>
-
-<header class="hero band" id="top">
-  <span class="g" data-g="ring" data-d="18" style="width:110px;top:14%;inset-inline-start:7%"></span>
-  <span class="g" data-g="dot" data-d="30" style="width:26px;top:58%;inset-inline-start:12%"></span>
-  <span class="g" data-g="brace" data-d="24" style="width:80px;top:22%;inset-inline-end:10%"></span>
-  <span class="g" data-g="square" data-d="10" style="width:46px;top:70%;inset-inline-end:6%;opacity:.6"></span>
-  <div class="wrap">
-    <div class="where"><i></i><span class="en">Software Developer · National Center of Meteorology</span><span class="ar">مطوّرة برمجيات · المركز الوطني للأرصاد</span></div>
-    <h1 class="name"><span class="en"><span class="first">Dareen</span><span class="last">Al-Sulami</span></span><span class="ar"><span class="first">دارين</span><span class="last">السلمي</span></span></h1>
-    <div class="rot"><span class="en">Full-stack engineer who builds </span><span class="ar">مهندسة برمجيات أبني </span><b id="rot">government platforms</b></div>
-    <div class="cta">
-      <a class="btn p" href="#work"><span class="en">See my work</span><span class="ar">استعرض أعمالي</span></a>
-      <a class="btn s" href="cv/Dareen_AlSulami_CV.pdf" target="_blank" rel="noopener"><span class="en">View CV ↗</span><span class="ar">السيرة الذاتية ↗</span></a>
-    </div>
-  </div>
-  <div class="badge" aria-hidden="true">
-    <svg viewBox="0 0 100 100"><circle class="rays" cx="50" cy="50" r="45" fill="none" stroke="var(--sky)" stroke-width="2.5" stroke-dasharray="4 7"/><circle cx="50" cy="50" r="35" fill="var(--coral)"/></svg>
-    <div><b>+6</b><span class="en">projects</span><span class="ar">مشاريع</span></div>
-  </div>
-<svg class="waves" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 C300 70 620 230 960 140 S1320 60 1440 90 V300 H0Z" style="fill:var(--skys)"/><path d="M0 230 C380 160 760 300 1100 210 S1380 170 1440 180 V300 H0Z" style="fill:color-mix(in srgb,var(--sky) 20%,var(--bg))"/><path d="M0 150 C300 70 620 230 960 140 S1320 60 1440 90" fill="none" style="stroke:var(--bg)" stroke-width="2" opacity=".8"/></svg>
-</header>
-
-<section class="band center" id="about">
-  <div class="wrap">
-    <h2 class="state"><span class="en">I turn <em>slow</em> workflows into simple services <span class="tag">3 days → 2 hours</span></span><span class="ar">أحوّل الإجراءات <em>البطيئة</em> إلى خدمات بسيطة <span class="tag">٣ أيام ← ساعتين</span></span></h2>
-    <div class="intro"><p><span class="en">I build enterprise platforms end to end: system architecture, REST APIs, background automation and accessible bilingual interfaces, with Python, Django, TypeScript, Next.js, React and SQL.</span><span class="ar">أبني المنصات المؤسسية من البداية للنهاية: معمارية الأنظمة، واجهات REST، أتمتة المهام في الخلفية، وواجهات ثنائية اللغة سهلة الوصول، باستخدام Python وDjango وTypeScript وNext.js وReact وSQL.</span></p><div class="ui"><div class="tabs" id="tabs" role="tablist" aria-label="Code files"></div><pre id="codev"></pre></div></div>
-    <div class="stats">
-      <div><strong>3d → 2h</strong><span class="en">request processing time</span><span class="ar">زمن معالجة الطلبات</span></div>
-      <div><strong>12</strong><span class="en">weather services integrated</span><span class="ar">خدمة أرصاد مدمجة</span></div>
-      <div><strong>~10M</strong><span class="en">records catalogued</span><span class="ar">سجل مفهرس تقريبًا</span></div>
-      <div><strong>4.86</strong><span class="en">GPA out of 5, first class honors</span><span class="ar">معدل من ٥ بمرتبة الشرف الأولى</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="band center" id="work" style="padding-top:0">
-  <div class="wrap">
-    <span class="label"><i class="dot"></i><span class="en">Selected work</span><span class="ar">أعمالي</span></span>
-    <h2 style="margin-top:10px"><span class="en">Projects that started with a problem</span><span class="ar">مشاريع بدأت بمشكلة وانتهت بحل</span></h2>
-    <p class="lead"><span class="en">Filter by type, or pick a technology in the stack below. Open any card for the full story.</span><span class="ar">صفّي حسب النوع، أو اختر تقنية من قسم التقنيات. افتح أي بطاقة لتفاصيل أكثر.</span></p>
-    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-    <div class="grid" id="grid"></div>
-    <p class="meta" style="margin-top:18px"><span class="en">Screens are drawn illustrations, not product screenshots.</span><span class="ar">الشاشات رسومات توضيحية وليست لقطات فعلية.</span></p>
-  </div>
-</section>
-
-<section class="band center" id="stack" style="background:var(--card)">
-  <div class="wrap">
-    <span class="label"><i class="dot"></i><span class="en">Technology stack</span><span class="ar">التقنيات</span></span>
-    <h2 style="margin:10px 0 12px"><span class="en">Tools I build with</span><span class="ar">أدواتي في البناء</span></h2>
-    <p class="lead"><span class="en">Tap a technology to see the projects that use it.</span><span class="ar">اضغط على أي تقنية لتشوف المشاريع اللي استخدمتها فيها.</span></p>
-    <div class="stack" id="stackg"></div>
-  </div>
-</section>
-
-<section class="band center" id="experience">
-  <div class="wrap">
-    <span class="label"><i class="dot"></i><span class="en">Experience</span><span class="ar">الخبرات</span></span>
-    <h2 style="margin:10px 0 36px"><span class="en">Four roles since 2024</span><span class="ar">أربع تجارب منذ ٢٠٢٤</span></h2>
-    <div class="xp" id="xp" style="background:var(--card);padding:12px;border-radius:28px"></div>
-  </div>
-</section>
-
-<section class="band center" id="education" style="padding-top:0">
-  <div class="wrap">
-    <span class="label"><i class="dot"></i><span class="en">Education</span><span class="ar">التعليم</span></span>
-    <h2 style="margin:10px 0 36px"><span class="en">Computer Science, with honors</span><span class="ar">علوم الحاسب بمرتبة الشرف</span></h2>
-    <div class="edu">
-      <div class="gpa">
-        <div class="meta"><span class="en">GPA</span><span class="ar">المعدل</span></div>
-        <strong>4.86<small> / 5.00</small></strong>
-        <p><span class="en">First Class Honors</span><span class="ar">مرتبة الشرف الأولى</span></p>
+  <nav aria-label="Main">
+    <div class="wrap">
+      <a class="logo" href="#top"><svg class="mono" viewBox="0 0 40 40" aria-hidden="true">
+          <ellipse cx="19" cy="21" rx="16" ry="6" fill="none" stroke="var(--sky)" stroke-width="2.4"
+            transform="rotate(-22 19 21)" />
+          <path d="M31 3.5q1.1 5.4 5.5 6.5q-4.4 1.1-5.5 6.5q-1.1-5.4-5.5-6.5q4.4-1.1 5.5-6.5z" fill="var(--sky)" />
+        </svg><span class="en">Dareen</span><span class="ar">دارين</span></a>
+      <div class="links">
+        <a href="#work"><span class="en">Work</span><span class="ar">أعمالي</span></a>
+        <a href="#stack"><span class="en">Stack</span><span class="ar">التقنيات</span></a>
+        <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرات</span></a>
+        <a href="#education"><span class="en">Education</span><span class="ar">التعليم</span></a>
       </div>
-      <div class="card" style="padding:30px;gap:10px;grid-column:auto">
-        <div class="meta"><span class="en">King Abdulaziz University · Jeddah · 2025</span><span class="ar">جامعة الملك عبدالعزيز · جدة · ٢٠٢٥</span></div>
-        <h3><span class="en">B.Sc. Computer Science</span><span class="ar">بكالوريوس علوم الحاسب</span></h3>
-        <p style="color:var(--soft)"><span class="en">Graduation project: Amneen, an AI-powered crowd management system.</span><span class="ar">مشروع التخرج: أمنين، نظام لإدارة الحشود بالذكاء الاصطناعي.</span></p>
-        <div><button class="more" type="button" data-open="amneen"><span class="en">Open Amneen</span><span class="ar">افتح أمنين</span></button></div>
+      <button class="btn s" id="lang" type="button"><span class="en">عربي</span><span class="ar">English</span></button>
+      <a class="btn p" href="#contact"><span class="en">Let's talk</span><span class="ar">تواصل معي</span></a>
+    </div>
+  </nav>
+
+  <header class="hero band" id="top">
+    <span class="g" data-g="ring" data-d="18" style="width:110px;top:14%;inset-inline-start:7%"></span>
+    <span class="g" data-g="dot" data-d="30" style="width:26px;top:58%;inset-inline-start:12%"></span>
+    <span class="g" data-g="brace" data-d="24" style="width:80px;top:22%;inset-inline-end:10%"></span>
+    <span class="g" data-g="square" data-d="10" style="width:46px;top:70%;inset-inline-end:6%;opacity:.6"></span>
+    <div class="wrap">
+      <div class="where"><i></i><span class="en">Software Developer · National Center of Meteorology</span><span
+          class="ar">مطوّرة برمجيات · المركز الوطني للأرصاد</span></div>
+      <h1 class="name"><span class="en"><span class="first">Dareen</span><span class="last">Al-Sulami</span></span><span
+          class="ar"><span class="first">دارين</span><span class="last">السلمي</span></span></h1>
+      <div class="rot"><span class="en">Full-stack engineer who builds </span><span class="ar">مهندسة برمجيات أبني
+        </span><b id="rot">government platforms</b></div>
+      <div class="cta">
+        <a class="btn p" href="#work"><span class="en">See my work</span><span class="ar">استعرض أعمالي</span></a>
+        <a class="btn s" href="cv/Dareen_AlSulami_CV.pdf" target="_blank" rel="noopener"><span class="en">View CV
+            ↗</span><span class="ar">السيرة الذاتية ↗</span></a>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="band contact" id="contact">
-  <span class="g" data-g="ring" style="width:110px;top:16%;inset-inline-start:8%;opacity:.8"></span>
-  <span class="g" data-g="plus" style="width:40px;top:22%;inset-inline-end:12%"></span>
-  <div class="wrap">
-    <h2 class="huge"><span class="en">Let's build<br><em>something useful</em></span><span class="ar">خلّنا نبني<br><em>شي يفرق</em></span></h2>
-    <p class="lead"><span class="en">Open to full-stack and backend roles, and to projects that need clean architecture and dependable automation.</span><span class="ar">متاحة لفرص تطوير الويب المتكامل والأنظمة الخلفية، وللمشاريع اللي تحتاج معمارية نظيفة وأتمتة موثوقة.</span></p>
-    <div class="cl">
-      <button class="btn p" type="button" id="copy">DareenAlsulami11@gmail.com <span class="en">· Copy</span><span class="ar">· نسخ</span></button>
-      <a class="btn s" href="mailto:DareenAlsulami11@gmail.com"><span class="en">Email me</span><span class="ar">راسلني</span></a>
-      <a class="btn s" href="https://www.linkedin.com/in/dareen-hamed-alsulami" rel="noopener">LinkedIn</a>
-      <a class="btn s" href="cv/Dareen_AlSulami_CV.pdf" download><span class="en">Download CV</span><span class="ar">تحميل السيرة الذاتية</span></a>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <circle class="rays" cx="50" cy="50" r="45" fill="none" stroke="var(--sky)" stroke-width="2.5"
+          stroke-dasharray="4 7" />
+        <circle cx="50" cy="50" r="35" fill="var(--coral)" />
+      </svg>
+      <div><b>+6</b><span class="en">projects</span><span class="ar">مشاريع</span></div>
     </div>
-  </div>
-</section>
+    <svg class="waves" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 150 C300 70 620 230 960 140 S1320 60 1440 90 V300 H0Z" style="fill:var(--skys)" />
+      <path d="M0 230 C380 160 760 300 1100 210 S1380 170 1440 180 V300 H0Z"
+        style="fill:color-mix(in srgb,var(--sky) 20%,var(--bg))" />
+      <path d="M0 150 C300 70 620 230 960 140 S1320 60 1440 90" fill="none" style="stroke:var(--bg)" stroke-width="2"
+        opacity=".8" />
+    </svg>
+  </header>
 
-<footer><div class="wrap"><span><span class="en">Designed and built by Dareen Al-Sulami</span><span class="ar">تصميم وتطوير دارين السلمي</span></span><span>© 2026</span></div></footer>
+  <section class="band center" id="about">
+    <div class="wrap">
+      <h2 class="state"><span class="en">I turn <em>slow</em> workflows into simple services <span class="tag">3 days →
+            2 hours</span></span><span class="ar">أحوّل الإجراءات <em>البطيئة</em> إلى خدمات بسيطة <span class="tag">٣
+            أيام ← ساعتين</span></span></h2>
+      <div class="intro">
+        <p><span class="en">I build enterprise platforms end to end: system architecture, REST APIs, background
+            automation and accessible bilingual interfaces, with Python, Django, TypeScript, Next.js, React and
+            SQL.</span><span class="ar">أبني المنصات المؤسسية من البداية للنهاية: معمارية الأنظمة، واجهات REST، أتمتة
+            المهام في الخلفية، وواجهات ثنائية اللغة سهلة الوصول، باستخدام Python وDjango وTypeScript وNext.js وReact
+            وSQL.</span></p>
+        <div class="ui">
+          <div class="tabs" id="tabs" role="tablist" aria-label="Code files"></div>
+          <pre id="codev"></pre>
+        </div>
+      </div>
+      <div class="stats">
+        <div><strong>3d → 2h</strong><span class="en">request processing time</span><span class="ar">زمن معالجة
+            الطلبات</span></div>
+        <div><strong>12</strong><span class="en">weather services integrated</span><span class="ar">خدمة أرصاد
+            مدمجة</span></div>
+        <div><strong>~10M</strong><span class="en">records catalogued</span><span class="ar">سجل مفهرس تقريبًا</span>
+        </div>
+        <div><strong>4.86</strong><span class="en">GPA out of 5, first class honors</span><span class="ar">معدل من ٥
+            بمرتبة الشرف الأولى</span></div>
+      </div>
+    </div>
+  </section>
 
-<dialog id="dlg" aria-labelledby="dtitle"><button class="close" id="dclose" type="button" aria-label="Close">×</button><div id="dcontent"></div></dialog>
+  <section class="band center" id="work" style="padding-top:0">
+    <div class="wrap">
+      <span class="label"><i class="dot"></i><span class="en">Selected work</span><span class="ar">أعمالي</span></span>
+      <h2 style="margin-top:10px"><span class="en">Projects that started with a problem</span><span class="ar">مشاريع
+          بدأت بمشكلة وانتهت بحل</span></h2>
+      <p class="lead"><span class="en">Filter by type, or pick a technology in the stack below. Open any card for the
+          full story.</span><span class="ar">صفّي حسب النوع، أو اختر تقنية من قسم التقنيات. افتح أي بطاقة لتفاصيل
+          أكثر.</span></p>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="grid" id="grid"></div>
+      <p class="meta" style="margin-top:18px"><span class="en">Screens are drawn illustrations, not product
+          screenshots.</span><span class="ar">الشاشات رسومات توضيحية وليست لقطات فعلية.</span></p>
+    </div>
+  </section>
 
-<script>
-{
-const root=document.documentElement,$=id=>document.getElementById(id);
-const T=o=>`<span class="en">${o[0]}</span><span class="ar">${o[1]}</span>`;
-const ar=()=>root.lang==='ar';
+  <section class="band center" id="stack" style="background:var(--card)">
+    <div class="wrap">
+      <span class="label"><i class="dot"></i><span class="en">Technology stack</span><span
+          class="ar">التقنيات</span></span>
+      <h2 style="margin:10px 0 12px"><span class="en">Tools I build with</span><span class="ar">أدواتي في البناء</span>
+      </h2>
+      <p class="lead"><span class="en">Tap a technology to see the projects that use it.</span><span class="ar">اضغط على
+          أي تقنية لتشوف المشاريع اللي استخدمتها فيها.</span></p>
+      <div class="stack" id="stackg"></div>
+    </div>
+  </section>
 
-/* floating shapes */
-const G={
- ring:'<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="var(--sky)" stroke-width="3" stroke-dasharray="6 8"/></svg>',
- dot:'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="var(--coral)"/></svg>',
- brace:'<svg viewBox="0 0 80 40"><text x="40" y="31" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="32" font-weight="600" fill="var(--sky)">{ }</text></svg>',
- square:'<svg viewBox="0 0 40 40"><rect x="6" y="6" width="28" height="28" rx="8" fill="var(--skys)" stroke="var(--sky)" stroke-width="2.5" transform="rotate(12 20 20)"/></svg>',
- plus:'<svg viewBox="0 0 40 40"><path d="M20 4v32M4 20h32" stroke="var(--coral)" stroke-width="5" stroke-linecap="round"/></svg>'
-};
-const paint=()=>document.querySelectorAll('[data-g]').forEach(e=>{if(!e.firstChild)e.innerHTML=G[e.dataset.g]});
-paint();
+  <section class="band center" id="experience">
+    <div class="wrap">
+      <span class="label"><i class="dot"></i><span class="en">Experience</span><span class="ar">الخبرات</span></span>
+      <h2 style="margin:10px 0 36px"><span class="en">Four roles since 2024</span><span class="ar">أربع تجارب منذ
+          ٢٠٢٤</span></h2>
+      <div class="xp" id="xp" style="background:var(--card);padding:12px;border-radius:28px"></div>
+    </div>
+  </section>
 
-/* language */
-const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){};rotNow()};
-$('lang').addEventListener('click',()=>setLang(ar()?'en':'ar'));
+  <section class="band center" id="education" style="padding-top:0">
+    <div class="wrap">
+      <span class="label"><i class="dot"></i><span class="en">Education</span><span class="ar">التعليم</span></span>
+      <h2 style="margin:10px 0 36px"><span class="en">Computer Science, with honors</span><span class="ar">علوم الحاسب
+          بمرتبة الشرف</span></h2>
+      <div class="edu">
+        <div class="gpa">
+          <div class="meta"><span class="en">GPA</span><span class="ar">المعدل</span></div>
+          <strong>4.86<small> / 5.00</small></strong>
+          <p><span class="en">First Class Honors</span><span class="ar">مرتبة الشرف الأولى</span></p>
+        </div>
+        <div class="card" style="padding:30px;gap:10px;grid-column:auto">
+          <div class="meta"><span class="en">King Abdulaziz University · Jeddah · 2025</span><span class="ar">جامعة
+              الملك عبدالعزيز · جدة · ٢٠٢٥</span></div>
+          <h3><span class="en">B.Sc. Computer Science</span><span class="ar">بكالوريوس علوم الحاسب</span></h3>
+          <p style="color:var(--soft)"><span class="en">Graduation project: Amneen, an AI-powered crowd management
+              system.</span><span class="ar">مشروع التخرج: أمنين، نظام لإدارة الحشود بالذكاء الاصطناعي.</span></p>
+          <div><button class="more" type="button" data-open="amneen"><span class="en">Open Amneen</span><span
+                class="ar">مشروع التخرج <b>أمنين</b> </span></button></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-/* rotating words */
-const R=[['government platforms','منصات حكومية'],['REST APIs','واجهات برمجية'],['workflow automation','أتمتة الإجراءات'],['data dashboards','لوحات بيانات']];
-let ri=0;const rot=$('rot');const rotNow=()=>{rot.textContent=R[ri][ar()?1:0]};
-setInterval(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;rot.classList.add('out');setTimeout(()=>{ri=(ri+1)%R.length;rotNow();rot.classList.remove('out')},250)},2400);
+  <section class="band contact" id="contact">
+    <span class="g" data-g="ring" style="width:110px;top:16%;inset-inline-start:8%;opacity:.8"></span>
+    <span class="g" data-g="plus" style="width:40px;top:22%;inset-inline-end:12%"></span>
+    <div class="wrap">
+      <h2 class="huge"><span class="en">Let's build<br><em>something useful</em></span><span class="ar">خلّنا
+          نبني<br><em>شي يفرق</em></span></h2>
+      <p class="lead"><span class="en">Open to full-stack and backend roles, and to projects that need clean
+          architecture and dependable automation.</span><span class="ar">متاحة لفرص تطوير الويب المتكامل والأنظمة
+          الخلفية، وللمشاريع اللي تحتاج معمارية نظيفة وأتمتة موثوقة.</span></p>
+      <div class="cl">
+        <button class="btn p" type="button" id="copy">DareenAlsulami11@gmail.com <span class="en">· Copy</span><span
+            class="ar">· نسخ</span></button>
+        <a class="btn s" href="mailto:DareenAlsulami11@gmail.com"><span class="en">Email me</span><span
+            class="ar">راسلني</span></a>
+        <a class="btn s" href="https://www.linkedin.com/in/dareen-hamed-alsulami" rel="noopener">LinkedIn</a>
+        <a class="btn s" href="cv/Dareen_AlSulami_CV.pdf" download><span class="en">Download CV</span><span
+            class="ar">تحميل السيرة الذاتية</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap"><span><span class="en">Designed and built by Dareen Al-Sulami</span><span class="ar">تصميم وتطوير
+          دارين السلمي</span></span><span>© 2026</span></div>
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dtitle"><button class="close" id="dclose" type="button"
+      aria-label="Close">×</button>
+    <div id="dcontent"></div>
+  </dialog>
+
+  <script>
+    {
+      const root = document.documentElement, $ = id => document.getElementById(id);
+      const T = o => `<span class="en">${o[0]}</span><span class="ar">${o[1]}</span>`;
+      const ar = () => root.lang === 'ar';
+
+      /* floating shapes */
+      const G = {
+        ring: '<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="var(--sky)" stroke-width="3" stroke-dasharray="6 8"/></svg>',
+        dot: '<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="var(--coral)"/></svg>',
+        brace: '<svg viewBox="0 0 80 40"><text x="40" y="31" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="32" font-weight="600" fill="var(--sky)">{ }</text></svg>',
+        square: '<svg viewBox="0 0 40 40"><rect x="6" y="6" width="28" height="28" rx="8" fill="var(--skys)" stroke="var(--sky)" stroke-width="2.5" transform="rotate(12 20 20)"/></svg>',
+        plus: '<svg viewBox="0 0 40 40"><path d="M20 4v32M4 20h32" stroke="var(--coral)" stroke-width="5" stroke-linecap="round"/></svg>'
+      };
+      const paint = () => document.querySelectorAll('[data-g]').forEach(e => { if (!e.firstChild) e.innerHTML = G[e.dataset.g] });
+      paint();
+
+      /* language */
+      const setLang = l => { root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr'; try { localStorage.setItem('lang', l) } catch (e) { }; rotNow() };
+      $('lang').addEventListener('click', () => setLang(ar() ? 'en' : 'ar'));
+
+      /* rotating words */
+      const R = [['government platforms', 'منصات حكومية'], ['REST APIs', 'واجهات برمجية'], ['workflow automation', 'أتمتة الإجراءات'], ['data dashboards', 'لوحات بيانات']];
+      let ri = 0; const rot = $('rot'); const rotNow = () => { rot.textContent = R[ri][ar() ? 1 : 0] };
+      setInterval(() => { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; rot.classList.add('out'); setTimeout(() => { ri = (ri + 1) % R.length; rotNow(); rot.classList.remove('out') }, 250) }, 2400);
 
 
-/* orbit around the name, like the logo */
-document.querySelectorAll('.name .first').forEach((el,i)=>{const id='orb'+i;el.insertAdjacentHTML('beforeend',`<svg class="orbit" viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true"><g transform="rotate(-7 300 95)"><path id="${id}" d="M14 100a286 60 0 1 0 572 0a286 60 0 1 0-572 0" fill="none" stroke="var(--sky)" stroke-width="2.2" stroke-opacity=".75" vector-effect="non-scaling-stroke"/><g class="spk"><path d="M0-15q2.2 10.5 12 15q-9.8 4.5-12 15q-2.2-10.5-12-15q9.8-4.5 12-15z" fill="var(--sky)"/>${matchMedia('(prefers-reduced-motion: reduce)').matches?'':`<animateMotion dur="9s" repeatCount="indefinite" keyPoints="0.75;1;0;0.75" keyTimes="0;0.25;0.25;1" calcMode="linear"><mpath href="#${id}"/></animateMotion>`}</g></g></svg>`);
- if(matchMedia('(prefers-reduced-motion: reduce)').matches)el.querySelector('.spk').setAttribute('transform','translate(520 52)')});
-/* hero code window */
-const F={"about.json": "{\n  <span class=\"k\">\"name\"</span>: <span class=\"s\">\"Dareen Al-Sulami\"</span>,\n  <span class=\"k\">\"role\"</span>: <span class=\"s\">\"Full-Stack Engineer\"</span>,\n  <span class=\"k\">\"open_to\"</span>: [<span class=\"s\">\"full-stack\"</span>, <span class=\"s\">\"backend\"</span>]\n}", "stack.py": "<span class=\"k\">stack</span> = {\n  <span class=\"s\">\"backend\"</span>: [<span class=\"s\">\"Django\"</span>, <span class=\"s\">\"Celery\"</span>, <span class=\"s\">\"ASP.NET\"</span>],\n  <span class=\"s\">\"frontend\"</span>: [<span class=\"s\">\"Next.js\"</span>, <span class=\"s\">\"React\"</span>, <span class=\"s\">\"Vue\"</span>],\n  <span class=\"s\">\"data\"</span>: [<span class=\"s\">\"PostgreSQL\"</span>, <span class=\"s\">\"DuckDB\"</span>],\n}", "impact.sql": "<span class=\"k\">SELECT</span> metric, result\n<span class=\"k\">FROM</span> impact;\n<span class=\"c\">-- processing time   3 days → 2 hours</span>\n<span class=\"c\">-- services merged   12</span>\n<span class=\"c\">-- records indexed   ~10M</span>"};
-const fk=Object.keys(F);let fi=0,auto=true;
-const showF=i=>{fi=i;$('codev').innerHTML=F[fk[i]]+'<span class="cur"></span>';document.querySelectorAll('#tabs button').forEach((b,j)=>b.setAttribute('aria-selected',j===i))};
-$('tabs').innerHTML=fk.map((k,i)=>`<button type="button" role="tab" data-i="${i}">${k}</button>`).join('');
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){auto=false;showF(+b.dataset.i)}});
-setInterval(()=>{if(auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches)showF((fi+1)%fk.length)},4000);
-showF(0);
+      /* orbit around the name, like the logo */
+      document.querySelectorAll('.name .first').forEach((el, i) => {
+        const id = 'orb' + i; el.insertAdjacentHTML('beforeend', `<svg class="orbit" viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true"><g transform="rotate(-7 300 95)"><path id="${id}" d="M14 100a286 60 0 1 0 572 0a286 60 0 1 0-572 0" fill="none" stroke="var(--sky)" stroke-width="2.2" stroke-opacity=".75" vector-effect="non-scaling-stroke"/><g class="spk"><path d="M0-15q2.2 10.5 12 15q-9.8 4.5-12 15q-2.2-10.5-12-15q9.8-4.5 12-15z" fill="var(--sky)"/>${matchMedia('(prefers-reduced-motion: reduce)').matches ? '' : `<animateMotion dur="9s" repeatCount="indefinite" keyPoints="0.75;1;0;0.75" keyTimes="0;0.25;0.25;1" calcMode="linear"><mpath href="#${id}"/></animateMotion>`}</g></g></svg>`);
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) el.querySelector('.spk').setAttribute('transform', 'translate(520 52)')
+      });
+      /* hero code window */
+      const F = { "about.json": "{\n  <span class=\"k\">\"name\"</span>: <span class=\"s\">\"Dareen Al-Sulami\"</span>,\n  <span class=\"k\">\"role\"</span>: <span class=\"s\">\"Full-Stack Engineer\"</span>,\n  <span class=\"k\">\"open_to\"</span>: [<span class=\"s\">\"full-stack\"</span>, <span class=\"s\">\"backend\"</span>]\n}", "stack.py": "<span class=\"k\">stack</span> = {\n  <span class=\"s\">\"backend\"</span>: [<span class=\"s\">\"Django\"</span>, <span class=\"s\">\"Celery\"</span>, <span class=\"s\">\"ASP.NET\"</span>],\n  <span class=\"s\">\"frontend\"</span>: [<span class=\"s\">\"Next.js\"</span>, <span class=\"s\">\"React\"</span>, <span class=\"s\">\"Vue\"</span>],\n  <span class=\"s\">\"data\"</span>: [<span class=\"s\">\"PostgreSQL\"</span>, <span class=\"s\">\"DuckDB\"</span>],\n}", "impact.sql": "<span class=\"k\">SELECT</span> metric, result\n<span class=\"k\">FROM</span> impact;\n<span class=\"c\">-- processing time   3 days → 2 hours</span>\n<span class=\"c\">-- services merged   12</span>\n<span class=\"c\">-- records indexed   ~10M</span>" };
+      const fk = Object.keys(F); let fi = 0, auto = true;
+      const showF = i => { fi = i; $('codev').innerHTML = F[fk[i]] + '<span class="cur"></span>'; document.querySelectorAll('#tabs button').forEach((b, j) => b.setAttribute('aria-selected', j === i)) };
+      $('tabs').innerHTML = fk.map((k, i) => `<button type="button" role="tab" data-i="${i}">${k}</button>`).join('');
+      $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; showF(+b.dataset.i) } });
+      setInterval(() => { if (auto && !matchMedia('(prefers-reduced-motion: reduce)').matches) showF((fi + 1) % fk.length) }, 4000);
+      showF(0);
 
-/* parallax */
-const hero=$('top'),gs=hero.querySelectorAll('.g[data-d]');
-hero.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
- gs.forEach(g=>{const d=+g.dataset.d;g.style.transform=`translate(${x*d}px,${y*d}px)`});});
-hero.addEventListener('pointerleave',()=>{gs.forEach(g=>g.style.transform='')});
+      /* parallax */
+      const hero = $('top'), gs = hero.querySelectorAll('.g[data-d]');
+      hero.addEventListener('pointermove', e => {
+        if (e.pointerType !== 'mouse') return; const r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        gs.forEach(g => { const d = +g.dataset.d; g.style.transform = `translate(${x * d}px,${y * d}px)` });
+      });
+      hero.addEventListener('pointerleave', () => { gs.forEach(g => g.style.transform = '') });
 
-/* projects */
-const W=x=>`<div class="win"><div class="dots"><i></i><i></i><i></i></div>${x}</div>`;
-const steps=['Request','Validate','Review','Approve','Notify'];
-const shots={
- flow:()=>`<div class="sim"><div class="steps">${steps.map((s,i)=>`${i?'<span class="arw">→</span>':''}<span class="st">${s}</span>`).join('')}</div><div class="race"><div class="lane"><span>Manual</span><div class="tr"><i></i></div><b>72 h</b></div><div class="lane auto"><span>With Celery</span><div class="tr"><i></i></div><b class="ct">0 h</b></div></div><div class="simrow"><small>Bars to scale · 97% faster</small><button class="btn k run" type="button" style="min-height:44px">▶ <span class="en">Run a request</span><span class="ar">شغّل طلب</span></button></div></div>`,
- portal:()=>W(`<div class="r"><span class="ln a"></span><span class="ln"></span></div><div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px">${Array.from({length:12},(_,i)=>`<div class="box" style="min-height:30px${i%5==1?';background:var(--skys)':''}"></div>`).join('')}</div>`),
- map:()=>W(`<div style="border-radius:10px;height:110px;background:color-mix(in srgb,#dcefff var(--mix),var(--card));overflow:hidden"><svg viewBox="0 0 300 110" width="100%" height="110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C60 40 120 90 180 60 S270 30 300 50" fill="none" stroke="#9fc4e0" stroke-width="2"/><path d="M0 92 C70 72 130 105 200 82 S280 62 300 76" fill="none" stroke="#9fc4e0" stroke-width="2"/><circle cx="110" cy="48" r="26" fill="#ffc23d" opacity=".75"/><circle cx="200" cy="64" r="16" fill="#ff6a45" opacity=".7"/><circle cx="60" cy="30" r="5" fill="var(--ink)"/><circle cx="240" cy="28" r="5" fill="var(--ink)"/></svg></div>`),
- data:()=>W(`<div class="r"><div class="box" style="min-height:30px;flex:3"></div><div class="box" style="min-height:30px;background:var(--sky)"></div></div>${[1,.8,.9,.6].map(w=>`<div class="r"><span class="ln" style="flex:${w}"></span><span class="ln" style="flex:.5"></span><span class="ln" style="flex:.3"></span></div>`).join('')}`),
- phone:()=>`<div class="phone"><div class="cam"><i style="left:14px;top:20px"></i><i style="left:38px;top:32px"></i><i style="left:60px;top:16px"></i><i style="left:84px;top:38px;border-color:#ff6a45"></i></div><div class="alert">High density · Gate 3</div><span class="ln" style="flex:none"></span><span class="ln" style="flex:none;width:60%"></span></div>`,
- api:()=>W([['GET','/api/orders'],['POST','/api/orders'],['PUT','/api/orders/{id}'],['GET','/api/customers']].map(([m,p])=>`<div class="ep"><b class="${m=='POST'?'po':m=='PUT'?'pu':''}">${m}</b>${p}</div>`).join(''))
-};
-const CATS=[['all','All','الكل'],['gov','Government platforms','منصات حكومية'],['data','Data','بيانات'],['ai','AI','ذكاء اصطناعي'],['backend','Backend','أنظمة خلفية']];
-const P=[
- {id:'anwaa',img:[['shots/anwaa-1.jpg','New service request form · example image','نموذج طلب خدمة جديد · صورة مثال'],['shots/anwaa-2.jpg','Automated workflow and activity log · example image','مراحل الطلب التلقائية وسجل النشاط · صورة مثال'],['shots/anwaa-3.jpg','Review queue and key figures · example image','قائمة المراجعة والمؤشرات · صورة مثال']],w:6,cat:'gov',bg:'#e7ebff',k:'flow',t:['Anwaa Services Platform','منصة خدمات أنواء'],m:['National Center of Meteorology · 2025–2026','المركز الوطني للأرصاد · ٢٠٢٥–٢٠٢٦'],
-  d:['Multi-stage service requests now run automatically as background tasks. Press run to compare.','مراحل طلبات الخدمة صارت تُنفَّذ تلقائيًا في الخلفية. اضغط تشغيل للمقارنة.'],
-  pb:['Service requests passed through several approval stages and took about three days to process.','طلبات الخدمة كانت تمر بعدة مراحل اعتماد وتستغرق حوالي ثلاثة أيام.'],
-  b:[['Designed and developed the platform end to end','صممت وطورت المنصة بالكامل'],['Automated multi-stage workflows with Celery','أتمتة الإجراءات متعددة المراحل باستخدام Celery'],['Data validation and audit logging','التحقق من البيانات وسجل التدقيق'],['Cloud storage and real-time notification integrations','ربط التخزين السحابي والإشعارات الفورية'],['Django and PostgreSQL backend with a Next.js front end','نظام خلفي بـ Django وPostgreSQL وواجهة أمامية بـ Next.js']],
-  r:['Processing time: <b>3 days → 2 hours</b>','زمن المعالجة: <b>٣ أيام ← ساعتين</b>'],s:['Python','Django','Next.js','PostgreSQL','Celery','OCI Object Storage','Firebase']},
- {id:'meteo',img:[['shots/meteo-1.jpg','All 12 services in one place · example image','جميع الخدمات الـ١٢ في مكان واحد · صورة مثال'],['shots/meteo-2.jpg','Forecast dashboard · example image','لوحة التوقعات · صورة مثال']],w:3,cat:'gov',bg:'#dcefff',k:'portal',t:['Meteorological Portal','البوابة الأرصادية'],m:['NCM via Map Dev · 2026–present · Lead','المركز الوطني للأرصاد عبر Map Dev · ٢٠٢٦–الآن · قائدة التطوير'],
-  d:['One portal that brings together 12 meteorological services.','بوابة واحدة تجمع ١٢ خدمة أرصادية.'],
-  pb:['Bring 12 meteorological services together in one fast, accessible portal.','جمع ١٢ خدمة أرصادية في بوابة واحدة سريعة وسهلة الوصول.'],
-  b:[['Lead the development of the portal','أقود تطوير البوابة'],['Integrated 12 meteorological services','دمج ١٢ خدمة أرصادية'],['API optimization and caching','تحسين الواجهات البرمجية والتخزين المؤقت'],['Interactive data visualization and a bilingual, accessible interface','عرض بيانات تفاعلي وواجهة ثنائية اللغة سهلة الوصول']],
-  r:['<b>12</b> services in one portal','<b>١٢</b> خدمة في بوابة واحدة'],s:['System architecture','Caching','Data visualization','AR / EN']},
- {id:'geo',img:[['shots/geo-1.jpg','Interactive map with layers · example image','خريطة تفاعلية مع الطبقات · صورة مثال'],['shots/geo-2.jpg','Station details on the map · example image','تفاصيل المحطة على الخريطة · صورة مثال']],w:3,cat:'gov',bg:'#d8f3e8',k:'map',t:['Meteorological Geospatial Portal','البوابة الأرصادية الجيومكانية'],m:['NCM via Map Dev · 2026–present · Architect','المركز الوطني للأرصاد عبر Map Dev · ٢٠٢٦–الآن · مسؤولة المعمارية'],
-  d:['The national geospatial weather portal, built to the DGA Platforms Code.','البوابة الوطنية للبيانات الجيومكانية للأرصاد، مع تطبيق كود المنصات.'],
-  pb:['Deliver national geospatial weather data through a portal that meets government platform standards.','تقديم البيانات الجيومكانية للأرصاد عبر بوابة متوافقة مع معايير المنصات الحكومية.'],
-  b:[['Architect and maintain the portal','أتولى معمارية البوابة وصيانتها'],['Applied the DGA Platforms Code','تطبيق كود المنصات'],['Interactive maps and data visualization','خرائط تفاعلية وعرض للبيانات'],['API performance and caching','أداء الواجهات البرمجية والتخزين المؤقت']],
-  r:['Platforms Code applied','مطبّقة لكود المنصات'],s:['System architecture','Geospatial data','REST APIs','Caching']},
- {id:'meta',img:[['shots/meta-1.jpg','Metadata search · example image','البحث في البيانات الوصفية · صورة مثال'],['shots/meta-2.jpg','Catalogue analytics · example image','تحليلات الفهرس · صورة مثال']],w:2,cat:'data',bg:'#fff1c9',k:'data',t:['Metadata management system','نظام إدارة البيانات الوصفية'],m:['NCM · 2024 · Cooperative training','المركز الوطني للأرصاد · ٢٠٢٤ · تدريب تعاوني'],
-  d:['Catalogue and search for meteorological metadata.','فهرسة وبحث في البيانات الوصفية للأرصاد.'],
-  pb:['Make about 10 million meteorological metadata records easy to find and explore.','تسهيل الوصول لحوالي ١٠ ملايين سجل من البيانات الوصفية للأرصاد واستكشافها.'],
-  b:[['Analytical database schema in DuckDB','مخطط قاعدة بيانات تحليلي في DuckDB'],['RESTful APIs in Django','واجهات REST باستخدام Django'],['Interactive dashboards in Vue.js','لوحات تفاعلية باستخدام Vue.js']],
-  r:['<b>~10M</b> records','<b>~١٠ ملايين</b> سجل'],s:['Django','DuckDB','Vue.js','REST APIs']},
- {id:'amneen',img:[['shots/amneen-1.jpg','Mobile alerts and predictions · example image','تنبيهات وتوقعات في التطبيق · صورة مثال'],['shots/amneen-2.jpg','Live cameras with density detection · example image','الكاميرات المباشرة مع كشف الكثافة · صورة مثال']],w:2,cat:'ai',bg:'#ffe3d6',k:'phone',t:['Amneen','أمنين'],m:['Graduation project · KAU · 2025','مشروع التخرج · جامعة الملك عبدالعزيز · ٢٠٢٥'],
-  d:['AI crowd management with camera monitoring and alerts.','إدارة الحشود بالذكاء الاصطناعي مع مراقبة الكاميرات والتنبيهات.'],
-  pb:['Detect crowd density from cameras and warn operators early.','كشف كثافة الحشود من الكاميرات وتنبيه المشغلين مبكرًا.'],
-  b:[['Camera monitoring with YOLO crowd density detection','مراقبة الكاميرات وكشف الكثافة باستخدام YOLO'],['Predictive analytics on crowd levels','تحليلات تنبؤية لمستويات الحشود'],['Automated alerts in a Flutter app','تنبيهات تلقائية في تطبيق Flutter'],['Django and PostgreSQL backend','نظام خلفي بـ Django وPostgreSQL']],
-  r:['AI + mobile','ذكاء اصطناعي + جوال'],s:['Flutter','Django','PostgreSQL','YOLO']},
- {id:'ghelaf',img:[['shots/ghelaf-1.jpg','REST endpoints · example image','واجهات REST · صورة مثال'],['shots/ghelaf-2.jpg','Database schema · example image','مخطط قاعدة البيانات · صورة مثال']],w:2,cat:'backend',bg:'#ffe0ea',k:'api',t:['Backend API platform','منصة الواجهات الخلفية'],m:['Ghelaf Almehan · 2024 · Team lead','غلاف المهن · ٢٠٢٤ · قائدة فريق'],
-  d:['Backend services and schemas, leading a team of three.','خدمات خلفية ومخططات بيانات مع قيادة فريق من ثلاثة.'],
-  pb:['Deliver the backend services for a business platform with a small team.','تسليم الخدمات الخلفية لمنصة أعمال مع فريق صغير.'],
-  b:[['About 20 RESTful API endpoints in ASP.NET Core','حوالي ٢٠ واجهة REST باستخدام ASP.NET Core'],['Relational database schemas on Azure SQL Database','مخططات قواعد بيانات علائقية على Azure SQL Database'],['Led three backend developers: sprint planning, task allocation, code reviews','قيادة ثلاثة مطورين: تخطيط السبرنت وتوزيع المهام ومراجعة الكود']],
-  r:['<b>~20</b> REST endpoints','<b>~٢٠</b> واجهة REST'],s:['C#','ASP.NET Core','Azure SQL Database']}
-];
-const bgc=c=>`color-mix(in srgb,${c} var(--mix),var(--card))`;
-$('grid').innerHTML=P.map((p,i)=>`<article class="card w${p.w}${i==P.length-1?' last':''}" data-id="${p.id}"><div class="shot" style="background:${bgc(p.bg)}">${shots[p.k]()}</div><div class="body"><div class="meta">${T(p.m)}</div><h3>${T(p.t)}</h3><p>${T(p.d)}</p><span class="res">${T(p.r)}</span><div class="foot"><div class="tags">${p.s.map(x=>`<span>${x}</span>`).join('')}</div><button class="more" type="button" data-open="${p.id}">${T(['Details','التفاصيل'])}</button></div></div></article>`).join('');
+      /* projects */
+      const W = x => `<div class="win"><div class="dots"><i></i><i></i><i></i></div>${x}</div>`;
+      const steps = ['Request', 'Validate', 'Review', 'Approve', 'Notify'];
+      const shots = {
+        flow: () => `<div class="sim"><div class="steps">${steps.map((s, i) => `${i ? '<span class="arw">→</span>' : ''}<span class="st">${s}</span>`).join('')}</div><div class="race"><div class="lane"><span>Manual</span><div class="tr"><i></i></div><b>72 h</b></div><div class="lane auto"><span>With Celery</span><div class="tr"><i></i></div><b class="ct">0 h</b></div></div><div class="simrow"><small>Bars to scale · 97% faster</small><button class="btn k run" type="button" style="min-height:44px">▶ <span class="en">Run a request</span><span class="ar">شغّل طلب</span></button></div></div>`,
+        portal: () => W(`<div class="r"><span class="ln a"></span><span class="ln"></span></div><div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px">${Array.from({ length: 12 }, (_, i) => `<div class="box" style="min-height:30px${i % 5 == 1 ? ';background:var(--skys)' : ''}"></div>`).join('')}</div>`),
+        map: () => W(`<div style="border-radius:10px;height:110px;background:color-mix(in srgb,#dcefff var(--mix),var(--card));overflow:hidden"><svg viewBox="0 0 300 110" width="100%" height="110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C60 40 120 90 180 60 S270 30 300 50" fill="none" stroke="#9fc4e0" stroke-width="2"/><path d="M0 92 C70 72 130 105 200 82 S280 62 300 76" fill="none" stroke="#9fc4e0" stroke-width="2"/><circle cx="110" cy="48" r="26" fill="#ffc23d" opacity=".75"/><circle cx="200" cy="64" r="16" fill="#ff6a45" opacity=".7"/><circle cx="60" cy="30" r="5" fill="var(--ink)"/><circle cx="240" cy="28" r="5" fill="var(--ink)"/></svg></div>`),
+        data: () => W(`<div class="r"><div class="box" style="min-height:30px;flex:3"></div><div class="box" style="min-height:30px;background:var(--sky)"></div></div>${[1, .8, .9, .6].map(w => `<div class="r"><span class="ln" style="flex:${w}"></span><span class="ln" style="flex:.5"></span><span class="ln" style="flex:.3"></span></div>`).join('')}`),
+        phone: () => `<div class="phone"><div class="cam"><i style="left:14px;top:20px"></i><i style="left:38px;top:32px"></i><i style="left:60px;top:16px"></i><i style="left:84px;top:38px;border-color:#ff6a45"></i></div><div class="alert">High density · Gate 3</div><span class="ln" style="flex:none"></span><span class="ln" style="flex:none;width:60%"></span></div>`,
+        api: () => W([['GET', '/api/orders'], ['POST', '/api/orders'], ['PUT', '/api/orders/{id}'], ['GET', '/api/customers']].map(([m, p]) => `<div class="ep"><b class="${m == 'POST' ? 'po' : m == 'PUT' ? 'pu' : ''}">${m}</b>${p}</div>`).join(''))
+      };
+      const CATS = [['all', 'All', 'الكل'], ['gov', 'Government platforms', 'منصات حكومية'], ['data', 'Data', 'بيانات'], ['ai', 'AI', 'ذكاء اصطناعي'], ['backend', 'Backend', 'أنظمة خلفية']];
+      const P = [
+        {
+          id: 'anwaa', img: [['shots/anwaa-1.jpg', 'New service request form · example image', 'نموذج طلب خدمة جديد · صورة مثال'], ['shots/anwaa-2.jpg', 'Automated workflow and activity log · example image', 'مراحل الطلب التلقائية وسجل النشاط · صورة مثال'], ['shots/anwaa-3.jpg', 'Review queue and key figures · example image', 'قائمة المراجعة والمؤشرات · صورة مثال']], w: 6, cat: 'gov', bg: '#e7ebff', k: 'flow', t: ['Anwaa Services Platform', 'منصة خدمات أنواء'], m: ['National Center of Meteorology · 2025–2026', 'المركز الوطني للأرصاد · ٢٠٢٥–٢٠٢٦'],
+          d: ['Multi-stage service requests now run automatically as background tasks. Press run to compare.', 'مراحل طلبات الخدمة صارت تُنفَّذ تلقائيًا في الخلفية. اضغط تشغيل للمقارنة.'],
+          pb: ['Service requests passed through several approval stages and took about three days to process.', 'طلبات الخدمة كانت تمر بعدة مراحل اعتماد وتستغرق حوالي ثلاثة أيام.'],
+          b: [['Designed and developed the platform end to end', 'صممت وطورت المنصة بالكامل'], ['Automated multi-stage workflows with Celery', 'أتمتة الإجراءات متعددة المراحل باستخدام Celery'], ['Data validation and audit logging', 'التحقق من البيانات وسجل التدقيق'], ['Cloud storage and real-time notification integrations', 'ربط التخزين السحابي والإشعارات الفورية'], ['Django and PostgreSQL backend with a Next.js front end', 'نظام خلفي بـ Django وPostgreSQL وواجهة أمامية بـ Next.js']],
+          r: ['Processing time: <b>3 days → 2 hours</b>', 'زمن المعالجة: <b>٣ أيام ← ساعتين</b>'], s: ['Python', 'Django', 'Next.js', 'PostgreSQL', 'Celery', 'OCI Object Storage', 'Firebase']
+        },
+        {
+          id: 'meteo', img: [['shots/meteo-1.jpg', 'All 12 services in one place · example image', 'جميع الخدمات الـ١٢ في مكان واحد · صورة مثال'], ['shots/meteo-2.jpg', 'Forecast dashboard · example image', 'لوحة التوقعات · صورة مثال']], w: 3, cat: 'gov', bg: '#dcefff', k: 'portal', t: ['Meteorological Portal', 'البوابة الأرصادية'], m: ['NCM via Map Dev · 2026–present · Lead', 'المركز الوطني للأرصاد عبر Map Dev · ٢٠٢٦–الآن · قائدة التطوير'],
+          d: ['One portal that brings together 12 meteorological services.', 'بوابة واحدة تجمع ١٢ خدمة أرصادية.'],
+          pb: ['Bring 12 meteorological services together in one fast, accessible portal.', 'جمع ١٢ خدمة أرصادية في بوابة واحدة سريعة وسهلة الوصول.'],
+          b: [['Lead the development of the portal', 'أقود تطوير البوابة'], ['Integrated 12 meteorological services', 'دمج ١٢ خدمة أرصادية'], ['API optimization and caching', 'تحسين الواجهات البرمجية والتخزين المؤقت'], ['Interactive data visualization and a bilingual, accessible interface', 'عرض بيانات تفاعلي وواجهة ثنائية اللغة سهلة الوصول']],
+          r: ['<b>12</b> services in one portal', '<b>١٢</b> خدمة في بوابة واحدة'], s: ['System architecture', 'Caching', 'Data visualization', 'AR / EN']
+        },
+        {
+          id: 'geo', img: [['shots/geo-1.jpg', 'Interactive map with layers · example image', 'خريطة تفاعلية مع الطبقات · صورة مثال'], ['shots/geo-2.jpg', 'Station details on the map · example image', 'تفاصيل المحطة على الخريطة · صورة مثال']], w: 3, cat: 'gov', bg: '#d8f3e8', k: 'map', t: ['Meteorological Geospatial Portal', 'البوابة الأرصادية الجيومكانية'], m: ['NCM via Map Dev · 2026–present · Architect', 'المركز الوطني للأرصاد عبر Map Dev · ٢٠٢٦–الآن · مسؤولة المعمارية'],
+          d: ['The national geospatial weather portal, built to the DGA Platforms Code.', 'البوابة الوطنية للبيانات الجيومكانية للأرصاد، مع تطبيق كود المنصات.'],
+          pb: ['Deliver national geospatial weather data through a portal that meets government platform standards.', 'تقديم البيانات الجيومكانية للأرصاد عبر بوابة متوافقة مع معايير المنصات الحكومية.'],
+          b: [['Architect and maintain the portal', 'أتولى معمارية البوابة وصيانتها'], ['Applied the DGA Platforms Code', 'تطبيق كود المنصات'], ['Interactive maps and data visualization', 'خرائط تفاعلية وعرض للبيانات'], ['API performance and caching', 'أداء الواجهات البرمجية والتخزين المؤقت']],
+          r: ['Platforms Code applied', 'مطبّقة لكود المنصات'], s: ['System architecture', 'Geospatial data', 'REST APIs', 'Caching']
+        },
+        {
+          id: 'meta', img: [['shots/meta-1.jpg', 'Metadata search · example image', 'البحث في البيانات الوصفية · صورة مثال'], ['shots/meta-2.jpg', 'Catalogue analytics · example image', 'تحليلات الفهرس · صورة مثال']], w: 2, cat: 'data', bg: '#fff1c9', k: 'data', t: ['Metadata management system', 'نظام إدارة البيانات الوصفية'], m: ['NCM · 2024 · Cooperative training', 'المركز الوطني للأرصاد · ٢٠٢٤ · تدريب تعاوني'],
+          d: ['Catalogue and search for meteorological metadata.', 'فهرسة وبحث في البيانات الوصفية للأرصاد.'],
+          pb: ['Make about 10 million meteorological metadata records easy to find and explore.', 'تسهيل الوصول لحوالي ١٠ ملايين سجل من البيانات الوصفية للأرصاد واستكشافها.'],
+          b: [['Analytical database schema in DuckDB', 'مخطط قاعدة بيانات تحليلي في DuckDB'], ['RESTful APIs in Django', 'واجهات REST باستخدام Django'], ['Interactive dashboards in Vue.js', 'لوحات تفاعلية باستخدام Vue.js']],
+          r: ['<b>~10M</b> records', '<b>~١٠ ملايين</b> سجل'], s: ['Django', 'DuckDB', 'Vue.js', 'REST APIs']
+        },
+        {
+          id: 'amneen', img: [['shots/amneen-1.jpg', 'Mobile alerts and predictions · example image', 'تنبيهات وتوقعات في التطبيق · صورة مثال'], ['shots/amneen-2.jpg', 'Live cameras with density detection · example image', 'الكاميرات المباشرة مع كشف الكثافة · صورة مثال']], w: 2, cat: 'ai', bg: '#ffe3d6', k: 'phone', t: ['Amneen', 'أمنين'], m: ['Graduation project · KAU · 2025', 'مشروع التخرج · جامعة الملك عبدالعزيز · ٢٠٢٥'],
+          d: ['AI crowd management with camera monitoring and alerts.', 'إدارة الحشود بالذكاء الاصطناعي مع مراقبة الكاميرات والتنبيهات.'],
+          pb: ['Detect crowd density from cameras and warn operators early.', 'كشف كثافة الحشود من الكاميرات وتنبيه المشغلين مبكرًا.'],
+          b: [['Camera monitoring with YOLO crowd density detection', 'مراقبة الكاميرات وكشف الكثافة باستخدام YOLO'], ['Predictive analytics on crowd levels', 'تحليلات تنبؤية لمستويات الحشود'], ['Automated alerts in a Flutter app', 'تنبيهات تلقائية في تطبيق Flutter'], ['Django and PostgreSQL backend', 'نظام خلفي بـ Django وPostgreSQL']],
+          r: ['AI + mobile', 'ذكاء اصطناعي + جوال'], s: ['Flutter', 'Django', 'PostgreSQL', 'YOLO']
+        },
+        {
+          id: 'ghelaf', img: [['shots/ghelaf-1.jpg', 'REST endpoints · example image', 'واجهات REST · صورة مثال'], ['shots/ghelaf-2.jpg', 'Database schema · example image', 'مخطط قاعدة البيانات · صورة مثال']], w: 2, cat: 'backend', bg: '#ffe0ea', k: 'api', t: ['Backend API platform', 'منصة الواجهات الخلفية'], m: ['Ghelaf Almehan · 2024 · Team lead', 'غلاف المهن · ٢٠٢٤ · قائدة فريق'],
+          d: ['Backend services and schemas, leading a team of three.', 'خدمات خلفية ومخططات بيانات مع قيادة فريق من ثلاثة.'],
+          pb: ['Deliver the backend services for a business platform with a small team.', 'تسليم الخدمات الخلفية لمنصة أعمال مع فريق صغير.'],
+          b: [['About 20 RESTful API endpoints in ASP.NET Core', 'حوالي ٢٠ واجهة REST باستخدام ASP.NET Core'], ['Relational database schemas on Azure SQL Database', 'مخططات قواعد بيانات علائقية على Azure SQL Database'], ['Led three backend developers: sprint planning, task allocation, code reviews', 'قيادة ثلاثة مطورين: تخطيط السبرنت وتوزيع المهام ومراجعة الكود']],
+          r: ['<b>~20</b> REST endpoints', '<b>~٢٠</b> واجهة REST'], s: ['C#', 'ASP.NET Core', 'Azure SQL Database']
+        }
+      ];
+      const bgc = c => `color-mix(in srgb,${c} var(--mix),var(--card))`;
+      $('grid').innerHTML = P.map((p, i) => `<article class="card w${p.w}${i == P.length - 1 ? ' last' : ''}" data-id="${p.id}"><div class="shot" style="background:${bgc(p.bg)}">${shots[p.k]()}</div><div class="body"><div class="meta">${T(p.m)}</div><h3>${T(p.t)}</h3><p>${T(p.d)}</p><span class="res">${T(p.r)}</span><div class="foot"><div class="tags">${p.s.map(x => `<span>${x}</span>`).join('')}</div><button class="more" type="button" data-open="${p.id}">${T(['Details', 'التفاصيل'])}</button></div></div></article>`).join('');
 
-/* filters */
-let cat='all',tech='';
-$('filters').innerHTML=CATS.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]=='all'}">${T([c[1],c[2]])}</button>`).join('')+`<button type="button" id="techf"><span id="techn"></span> ×</button>`;
-const apply=()=>{const cards=document.querySelectorAll('.card[data-id]');let n=0;
- cards.forEach(c=>{const p=P.find(x=>x.id===c.dataset.id);const ok=(cat==='all'||p.cat===cat)&&(!tech||p.s.includes(tech));c.hidden=!ok;n+=ok});
- $('grid').classList.toggle('f',cat!=='all'||!!tech);
- document.querySelectorAll('#filters [data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
- $('techf').classList.toggle('on',!!tech);$('techn').textContent=tech};
-$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='techf')tech='';else{cat=b.dataset.c;tech=''}apply()});
+      /* filters */
+      let cat = 'all', tech = '';
+      $('filters').innerHTML = CATS.map(c => `<button type="button" data-c="${c[0]}" aria-pressed="${c[0] == 'all'}">${T([c[1], c[2]])}</button>`).join('') + `<button type="button" id="techf"><span id="techn"></span> ×</button>`;
+      const apply = () => {
+        const cards = document.querySelectorAll('.card[data-id]'); let n = 0;
+        cards.forEach(c => { const p = P.find(x => x.id === c.dataset.id); const ok = (cat === 'all' || p.cat === cat) && (!tech || p.s.includes(tech)); c.hidden = !ok; n += ok });
+        $('grid').classList.toggle('f', cat !== 'all' || !!tech);
+        document.querySelectorAll('#filters [data-c]').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === cat));
+        $('techf').classList.toggle('on', !!tech); $('techn').textContent = tech
+      };
+      $('filters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'techf') tech = ''; else { cat = b.dataset.c; tech = '' } apply() });
 
-/* workflow simulator */
-document.addEventListener('click',e=>{const b=e.target.closest('.run');if(!b)return;const sim=b.closest('.sim');const st=sim.querySelectorAll('.st'),bar=sim.querySelector('.auto .tr i'),ct=sim.querySelector('.ct');
- b.disabled=true;st.forEach(s=>s.classList.remove('on'));bar.style.transition='none';bar.style.width='0';ct.textContent='0 h';void bar.offsetWidth;bar.style.transition='';
- st.forEach((s,i)=>setTimeout(()=>s.classList.add('on'),i*320));setTimeout(()=>{bar.style.width=(2/72*100)+'%'},50);
- let h=0;const iv=setInterval(()=>{h+=.25;ct.textContent=(h%1?h.toFixed(1):h)+' h';if(h>=2){clearInterval(iv);b.disabled=false}},200)});
+      /* workflow simulator */
+      document.addEventListener('click', e => {
+        const b = e.target.closest('.run'); if (!b) return; const sim = b.closest('.sim'); const st = sim.querySelectorAll('.st'), bar = sim.querySelector('.auto .tr i'), ct = sim.querySelector('.ct');
+        b.disabled = true; st.forEach(s => s.classList.remove('on')); bar.style.transition = 'none'; bar.style.width = '0'; ct.textContent = '0 h'; void bar.offsetWidth; bar.style.transition = '';
+        st.forEach((s, i) => setTimeout(() => s.classList.add('on'), i * 320)); setTimeout(() => { bar.style.width = (2 / 72 * 100) + '%' }, 50);
+        let h = 0; const iv = setInterval(() => { h += .25; ct.textContent = (h % 1 ? h.toFixed(1) : h) + ' h'; if (h >= 2) { clearInterval(iv); b.disabled = false } }, 200)
+      });
 
-/* stack */
-const tc={Python:'#3776ab',TypeScript:'#3178c6',JavaScript:'#e6c400','C#':'#7b4ab8',SQL:'#8a93ad','Next.js':'#171a24',React:'#4fc3e8','Vue.js':'#41b883',Flutter:'#47c5fb',Django:'#0c4b33','Django REST Framework':'#a30000','ASP.NET Core':'#5c2d91','Entity Framework Core':'#68217a',Celery:'#a9cc54',PostgreSQL:'#336791','SQL Server':'#cc2927',DuckDB:'#d4c400','Azure SQL Database':'#0078d4',Docker:'#2496ed',Git:'#f05032','OCI Object Storage':'#c74634',Firebase:'#ffca28','REST APIs':'#4f63f0','System architecture':'#ff6a45',Caching:'#ffc23d','Database design':'#2fbf71','Agile / Scrum':'#9aa3bd'};
-const S=[[['Languages','اللغات'],['Python','TypeScript','JavaScript','C#','SQL']],[['Frontend','الواجهات'],['Next.js','React','Vue.js','Flutter']],[['Backend','الأنظمة الخلفية'],['Django','Django REST Framework','ASP.NET Core','Entity Framework Core','Celery']],[['Databases','قواعد البيانات'],['PostgreSQL','SQL Server','Azure SQL Database','DuckDB']],[['Cloud and tools','السحابة والأدوات'],['Docker','Git','OCI Object Storage','Firebase']],[['Engineering','الهندسة'],['System architecture','REST APIs','Caching','Database design','Agile / Scrum']]];
-const used=t=>P.filter(p=>p.s.includes(t)).length;
-$('stackg').innerHTML=S.map(([n,a])=>`<div class="grp"><h3>${T(n)}</h3><div class="chips">${a.map(t=>`<button type="button" data-t="${t}"><i style="background:${tc[t]||'#9aa3bd'}"></i>${t}${used(t)?`<sup>${used(t)}</sup>`:''}</button>`).join('')}</div></div>`).join('');
-$('stackg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.t;
- if(!used(t)){toast(ar()?'تقنية أستخدمها بشكل عام، بدون مشروع محدد هنا':'A general skill, not tied to one project here');return}
- tech=t;cat='all';apply();$('work').scrollIntoView()});
+      /* stack */
+      const tc = { Python: '#3776ab', TypeScript: '#3178c6', JavaScript: '#e6c400', 'C#': '#7b4ab8', SQL: '#8a93ad', 'Next.js': '#171a24', React: '#4fc3e8', 'Vue.js': '#41b883', Flutter: '#47c5fb', Django: '#0c4b33', 'Django REST Framework': '#a30000', 'ASP.NET Core': '#5c2d91', 'Entity Framework Core': '#68217a', Celery: '#a9cc54', PostgreSQL: '#336791', 'SQL Server': '#cc2927', DuckDB: '#d4c400', 'Azure SQL Database': '#0078d4', Docker: '#2496ed', Git: '#f05032', 'OCI Object Storage': '#c74634', Firebase: '#ffca28', 'REST APIs': '#4f63f0', 'System architecture': '#ff6a45', Caching: '#ffc23d', 'Database design': '#2fbf71', 'Agile / Scrum': '#9aa3bd' };
+      const S = [[['Languages', 'اللغات'], ['Python', 'TypeScript', 'JavaScript', 'C#', 'SQL']], [['Frontend', 'الواجهات'], ['Next.js', 'React', 'Vue.js', 'Flutter']], [['Backend', 'الأنظمة الخلفية'], ['Django', 'Django REST Framework', 'ASP.NET Core', 'Entity Framework Core', 'Celery']], [['Databases', 'قواعد البيانات'], ['PostgreSQL', 'SQL Server', 'Azure SQL Database', 'DuckDB']], [['Cloud and tools', 'السحابة والأدوات'], ['Docker', 'Git', 'OCI Object Storage', 'Firebase']], [['Engineering', 'الهندسة'], ['System architecture', 'REST APIs', 'Caching', 'Database design', 'Agile / Scrum']]];
+      const used = t => P.filter(p => p.s.includes(t)).length;
+      $('stackg').innerHTML = S.map(([n, a]) => `<div class="grp"><h3>${T(n)}</h3><div class="chips">${a.map(t => `<button type="button" data-t="${t}"><i style="background:${tc[t] || '#9aa3bd'}"></i>${t}${used(t) ? `<sup>${used(t)}</sup>` : ''}</button>`).join('')}</div></div>`).join('');
+      $('stackg').addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return; const t = b.dataset.t;
+        if (!used(t)) { toast(ar() ? 'تقنية أستخدمها بشكل عام، بدون مشروع محدد هنا' : 'A general skill, not tied to one project here'); return }
+        tech = t; cat = 'all'; apply(); $('work').scrollIntoView()
+      });
 
-/* experience accordion */
-const X=[
- {now:1,w:['Jun 2026 – present','يونيو ٢٠٢٦ – الآن'],t:['Software Developer','مطوّرة برمجيات'],o:['National Center of Meteorology, via Map Dev','المركز الوطني للأرصاد، عبر Map Dev'],d:['Lead the development of the Meteorological Portal, integrating 12 services, and architect and maintain the Meteorological Geospatial Portal. Focus on system architecture, API optimization, caching, interactive data visualization and accessible bilingual interfaces.','أقود تطوير البوابة الأرصادية التي تدمج ١٢ خدمة، وأتولى معمارية وصيانة البوابة الأرصادية الجيومكانية. أركز على معمارية الأنظمة وتحسين الواجهات البرمجية والتخزين المؤقت وعرض البيانات التفاعلي والواجهات ثنائية اللغة سهلة الوصول.']},
- {w:['Nov 2025 – May 2026','نوفمبر ٢٠٢٥ – مايو ٢٠٢٦'],t:['Software Engineer','مهندسة برمجيات'],o:['National Center of Meteorology, Tamheer','المركز الوطني للأرصاد، برنامج تمهير'],d:['Designed and developed the Anwaa Services Platform end to end. Automated multi-stage workflows with Celery, cutting request processing from three days to two hours, and added data validation, audit logging, cloud storage and real-time notifications.','صممت وطورت منصة خدمات أنواء بالكامل. أتمتة الإجراءات متعددة المراحل باستخدام Celery وتقليل زمن معالجة الطلبات من ثلاثة أيام إلى ساعتين، مع التحقق من البيانات وسجل التدقيق والتخزين السحابي والإشعارات الفورية.']},
- {w:['Apr – Dec 2024','أبريل – ديسمبر ٢٠٢٤'],t:['Backend Developer and Team Lead','مطوّرة أنظمة خلفية وقائدة فريق'],o:['Ghelaf Almehan','غلاف المهن'],d:['Built backend services in ASP.NET Core with about 20 RESTful endpoints and relational schemas. Led three backend developers through sprint planning, task allocation, code reviews and technical coordination.','بنيت خدمات خلفية باستخدام ASP.NET Core بحوالي ٢٠ واجهة REST ومخططات قواعد بيانات. قدت فريقًا من ثلاثة مطورين في تخطيط السبرنت وتوزيع المهام ومراجعة الكود والتنسيق التقني.']},
- {w:['Jun – Aug 2024','يونيو – أغسطس ٢٠٢٤'],t:['Full-Stack Developer','مطوّرة ويب متكاملة'],o:['National Center of Meteorology, cooperative training','المركز الوطني للأرصاد، تدريب تعاوني'],d:['Built a meteorological metadata management system with Django, DuckDB and Vue.js, cataloguing about 10 million records, with analytical schemas, REST APIs and interactive dashboards.','بنيت نظام إدارة البيانات الوصفية للأرصاد باستخدام Django وDuckDB وVue.js لفهرسة حوالي ١٠ ملايين سجل، مع مخططات تحليلية وواجهات REST ولوحات تفاعلية.']}
-];
-$('xp').innerHTML=X.map((x,i)=>`<div class="x${i?'':' open'}"><button type="button" aria-expanded="${!i}"><div><span class="when${x.now?' now':''}">${T(x.w)}</span><h3 style="margin-top:8px">${T(x.t)}</h3><div class="org">${T(x.o)}</div></div><span class="chev">⌄</span></button><div class="det">${T(x.d)}</div></div>`).join('');
-$('xp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.parentElement;x.classList.toggle('open');b.setAttribute('aria-expanded',x.classList.contains('open'))});
+      /* experience accordion */
+      const X = [
+        { now: 1, w: ['Jun 2026 – present', 'يونيو ٢٠٢٦ – الآن'], t: ['Software Developer', 'مطوّرة برمجيات'], o: ['National Center of Meteorology, via Map Dev', 'المركز الوطني للأرصاد، عبر Map Dev'], d: ['Lead the development of the Meteorological Portal, integrating 12 services, and architect and maintain the Meteorological Geospatial Portal. Focus on system architecture, API optimization, caching, interactive data visualization and accessible bilingual interfaces.', 'أقود تطوير البوابة الأرصادية التي تدمج ١٢ خدمة، وأتولى معمارية وصيانة البوابة الأرصادية الجيومكانية. أركز على معمارية الأنظمة وتحسين الواجهات البرمجية والتخزين المؤقت وعرض البيانات التفاعلي والواجهات ثنائية اللغة سهلة الوصول.'] },
+        { w: ['Nov 2025 – May 2026', 'نوفمبر ٢٠٢٥ – مايو ٢٠٢٦'], t: ['Software Engineer', 'مهندسة برمجيات'], o: ['National Center of Meteorology, Tamheer', 'المركز الوطني للأرصاد، برنامج تمهير'], d: ['Designed and developed the Anwaa Services Platform end to end. Automated multi-stage workflows with Celery, cutting request processing from three days to two hours, and added data validation, audit logging, cloud storage and real-time notifications.', 'صممت وطورت منصة خدمات أنواء بالكامل. أتمتة الإجراءات متعددة المراحل باستخدام Celery وتقليل زمن معالجة الطلبات من ثلاثة أيام إلى ساعتين، مع التحقق من البيانات وسجل التدقيق والتخزين السحابي والإشعارات الفورية.'] },
+        { w: ['Apr – Dec 2024', 'أبريل – ديسمبر ٢٠٢٤'], t: ['Backend Developer and Team Lead', 'مطوّرة أنظمة خلفية وقائدة فريق'], o: ['Ghelaf Almehan', 'غلاف المهن'], d: ['Built backend services in ASP.NET Core with about 20 RESTful endpoints and relational schemas. Led three backend developers through sprint planning, task allocation, code reviews and technical coordination.', 'بنيت خدمات خلفية باستخدام ASP.NET Core بحوالي ٢٠ واجهة REST ومخططات قواعد بيانات. قدت فريقًا من ثلاثة مطورين في تخطيط السبرنت وتوزيع المهام ومراجعة الكود والتنسيق التقني.'] },
+        { w: ['Jun – Aug 2024', 'يونيو – أغسطس ٢٠٢٤'], t: ['Full-Stack Developer', 'مطوّرة ويب متكاملة'], o: ['National Center of Meteorology, cooperative training', 'المركز الوطني للأرصاد، تدريب تعاوني'], d: ['Built a meteorological metadata management system with Django, DuckDB and Vue.js, cataloguing about 10 million records, with analytical schemas, REST APIs and interactive dashboards.', 'بنيت نظام إدارة البيانات الوصفية للأرصاد باستخدام Django وDuckDB وVue.js لفهرسة حوالي ١٠ ملايين سجل، مع مخططات تحليلية وواجهات REST ولوحات تفاعلية.'] }
+      ];
+      $('xp').innerHTML = X.map((x, i) => `<div class="x${i ? '' : ' open'}"><button type="button" aria-expanded="${!i}"><div><span class="when${x.now ? ' now' : ''}">${T(x.w)}</span><h3 style="margin-top:8px">${T(x.t)}</h3><div class="org">${T(x.o)}</div></div><span class="chev">⌄</span></button><div class="det">${T(x.d)}</div></div>`).join('');
+      $('xp').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const x = b.parentElement; x.classList.toggle('open'); b.setAttribute('aria-expanded', x.classList.contains('open')) });
 
-/* dialog + gallery */
-const dlg=$('dlg');let gi=0,gn=0;
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const openP=id=>{const p=P.find(x=>x.id===id);if(!p)return;const im=p.img||[];gn=im.length;gi=0;
- const slides=gn?im.map((x,i)=>`<figure class="slide"><img src="${esc(x[0])}" alt="${esc(x[1]||p.t[0])}" ${i?'loading="lazy"':''}></figure>`).join(''):`<figure class="slide ill" style="background:${bgc(p.bg)}">${p.k==='flow'?shots.portal():shots[p.k]()}<span class="soon">${T(['Illustration · screenshots coming soon','رسم توضيحي · الصور قريبًا'])}</span></figure>`;
- const ctl=gn>1?`<button class="gbtn gprev" type="button" aria-label="Previous image">‹</button><button class="gbtn gnext" type="button" aria-label="Next image">›</button><span class="gcount" id="gcount"></span>`:'';
- const exp=gn?`<button class="gbtn gexp" type="button" aria-label="Full screen">⤢</button>`:'';
- const th=gn>1?`<div class="thumbs" id="thumbs">${im.map((x,i)=>`<button type="button" data-g="${i}" aria-label="Image ${i+1}"><img src="${esc(x[0])}" alt="" loading="lazy"></button>`).join('')}</div>`:'';
- const cap=gn?`<p class="gcap" id="gcap"></p>`:'';
- $('dcontent').innerHTML=`<div class="gal" style="background:${bgc(p.bg)}"><div class="gtrack" id="gtrack" tabindex="0">${slides}</div>${ctl}${exp}</div>${th}${cap}<div class="dbody"><div class="meta">${T(p.m)}</div><h3 id="dtitle">${T(p.t)}</h3><div><h4>${T(['The goal','الهدف'])}</h4><p style="margin:4px 0 0">${T(p.pb)}</p></div><div><h4>${T(['What I built','وش بنيت'])}</h4><ul>${p.b.map(x=>`<li>${T(x)}</li>`).join('')}</ul></div><span class="res" style="background:var(--card)">${T(p.r)}</span><div class="tags">${p.s.map(x=>`<span style="background:var(--card)">${x}</span>`).join('')}</div></div>`;
- dlg.classList.remove('full');dlg._p=p;
- $('gtrack').addEventListener('scroll',()=>{const t=$('gtrack'),i=Math.round(t.scrollLeft/t.clientWidth);if(i!==gi){gi=i;syncG()}},{passive:true});
- if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');syncG()};
-const syncG=()=>{const p=dlg._p;if(!p||!gn)return;
- if($('gcount'))$('gcount').textContent=`${gi+1} / ${gn}`;
- const c=p.img[gi];if($('gcap'))$('gcap').innerHTML=c[1]?T([esc(c[1]),esc(c[2]||c[1])]):'';
- document.querySelectorAll('#thumbs button').forEach((b,i)=>b.setAttribute('aria-current',i===gi));
- const pv=dlg.querySelector('.gprev'),nx=dlg.querySelector('.gnext');if(pv){pv.disabled=gi===0;nx.disabled=gi===gn-1}};
-const goG=i=>{if(!gn)return;gi=Math.max(0,Math.min(gn-1,i));const t=$('gtrack');t.scrollTo({left:gi*t.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});syncG()};
-const fullG=on=>{dlg.classList.toggle('full',on);requestAnimationFrame(()=>{const t=$('gtrack');t.scrollLeft=gi*t.clientWidth})};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openP(b.dataset.open)});
-dlg.addEventListener('click',e=>{
- if(e.target===dlg)return dlg.close();
- if(e.target.closest('.gprev'))return goG(gi-1);
- if(e.target.closest('.gnext'))return goG(gi+1);
- const tb=e.target.closest('#thumbs [data-g]');if(tb)return goG(+tb.dataset.g);
- if(e.target.closest('.gexp')||(gn&&e.target.closest('.slide')))fullG(!dlg.classList.contains('full'))});
-dlg.addEventListener('keydown',e=>{if(!gn)return;if(e.key==='ArrowRight'){e.preventDefault();goG(gi+1)}else if(e.key==='ArrowLeft'){e.preventDefault();goG(gi-1)}else if(e.key==='Escape'&&dlg.classList.contains('full')){e.preventDefault();fullG(false)}});
-$('dclose').addEventListener('click',()=>{if(dlg.classList.contains('full'))fullG(false);else dlg.close()});
+      /* dialog + gallery */
+      const dlg = $('dlg'); let gi = 0, gn = 0;
+      const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+      const openP = id => {
+        const p = P.find(x => x.id === id); if (!p) return; const im = p.img || []; gn = im.length; gi = 0;
+        const slides = gn ? im.map((x, i) => `<figure class="slide"><img src="${esc(x[0])}" alt="${esc(x[1] || p.t[0])}" ${i ? 'loading="lazy"' : ''}></figure>`).join('') : `<figure class="slide ill" style="background:${bgc(p.bg)}">${p.k === 'flow' ? shots.portal() : shots[p.k]()}<span class="soon">${T(['Illustration · screenshots coming soon', 'رسم توضيحي · الصور قريبًا'])}</span></figure>`;
+        const ctl = gn > 1 ? `<button class="gbtn gprev" type="button" aria-label="Previous image">‹</button><button class="gbtn gnext" type="button" aria-label="Next image">›</button><span class="gcount" id="gcount"></span>` : '';
+        const exp = gn ? `<button class="gbtn gexp" type="button" aria-label="Full screen">⤢</button>` : '';
+        const th = gn > 1 ? `<div class="thumbs" id="thumbs">${im.map((x, i) => `<button type="button" data-g="${i}" aria-label="Image ${i + 1}"><img src="${esc(x[0])}" alt="" loading="lazy"></button>`).join('')}</div>` : '';
+        const cap = gn ? `<p class="gcap" id="gcap"></p>` : '';
+        $('dcontent').innerHTML = `<div class="gal" style="background:${bgc(p.bg)}"><div class="gtrack" id="gtrack" tabindex="0">${slides}</div>${ctl}${exp}</div>${th}${cap}<div class="dbody"><div class="meta">${T(p.m)}</div><h3 id="dtitle">${T(p.t)}</h3><div><h4>${T(['The goal', 'الهدف'])}</h4><p style="margin:4px 0 0">${T(p.pb)}</p></div><div><h4>${T(['What I built', 'وش بنيت'])}</h4><ul>${p.b.map(x => `<li>${T(x)}</li>`).join('')}</ul></div><span class="res" style="background:var(--card)">${T(p.r)}</span><div class="tags">${p.s.map(x => `<span style="background:var(--card)">${x}</span>`).join('')}</div></div>`;
+        dlg.classList.remove('full'); dlg._p = p;
+        $('gtrack').addEventListener('scroll', () => { const t = $('gtrack'), i = Math.round(t.scrollLeft / t.clientWidth); if (i !== gi) { gi = i; syncG() } }, { passive: true });
+        if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); syncG()
+      };
+      const syncG = () => {
+        const p = dlg._p; if (!p || !gn) return;
+        if ($('gcount')) $('gcount').textContent = `${gi + 1} / ${gn}`;
+        const c = p.img[gi]; if ($('gcap')) $('gcap').innerHTML = c[1] ? T([esc(c[1]), esc(c[2] || c[1])]) : '';
+        document.querySelectorAll('#thumbs button').forEach((b, i) => b.setAttribute('aria-current', i === gi));
+        const pv = dlg.querySelector('.gprev'), nx = dlg.querySelector('.gnext'); if (pv) { pv.disabled = gi === 0; nx.disabled = gi === gn - 1 }
+      };
+      const goG = i => { if (!gn) return; gi = Math.max(0, Math.min(gn - 1, i)); const t = $('gtrack'); t.scrollTo({ left: gi * t.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); syncG() };
+      const fullG = on => { dlg.classList.toggle('full', on); requestAnimationFrame(() => { const t = $('gtrack'); t.scrollLeft = gi * t.clientWidth }) };
+      document.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openP(b.dataset.open) });
+      dlg.addEventListener('click', e => {
+        if (e.target === dlg) return dlg.close();
+        if (e.target.closest('.gprev')) return goG(gi - 1);
+        if (e.target.closest('.gnext')) return goG(gi + 1);
+        const tb = e.target.closest('#thumbs [data-g]'); if (tb) return goG(+tb.dataset.g);
+        if (e.target.closest('.gexp') || (gn && e.target.closest('.slide'))) fullG(!dlg.classList.contains('full'))
+      });
+      dlg.addEventListener('keydown', e => { if (!gn) return; if (e.key === 'ArrowRight') { e.preventDefault(); goG(gi + 1) } else if (e.key === 'ArrowLeft') { e.preventDefault(); goG(gi - 1) } else if (e.key === 'Escape' && dlg.classList.contains('full')) { e.preventDefault(); fullG(false) } });
+      $('dclose').addEventListener('click', () => { if (dlg.classList.contains('full')) fullG(false); else dlg.close() });
 
-/* copy + toast */
-let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200)};
-$('copy').addEventListener('click',()=>{navigator.clipboard?.writeText('DareenAlsulami11@gmail.com').then(()=>toast(ar()?'تم نسخ الإيميل':'Email copied'),()=>toast(ar()?'انسخ الإيميل من الزر':'Copy the address from the button'))});
+      /* copy + toast */
+      let tt; const toast = m => { const t = $('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200) };
+      $('copy').addEventListener('click', () => { navigator.clipboard?.writeText('DareenAlsulami11@gmail.com').then(() => toast(ar() ? 'تم نسخ الإيميل' : 'Email copied'), () => toast(ar() ? 'انسخ الإيميل من الزر' : 'Copy the address from the button')) });
 
-/* thermometer scroll gauge */
-const onScroll=()=>{const h=root.scrollHeight-innerHeight,v=h>0?Math.round(scrollY/h*100):0;$('rbar').style.strokeDashoffset=113.1*(1-v/100);$('ttxt').textContent=v+'%'};
-addEventListener('scroll',onScroll,{passive:true});onScroll();
+      /* thermometer scroll gauge */
+      const onScroll = () => { const h = root.scrollHeight - innerHeight, v = h > 0 ? Math.round(scrollY / h * 100) : 0; $('rbar').style.strokeDashoffset = 113.1 * (1 - v / 100); $('ttxt').textContent = v + '%' };
+      addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-try{if(localStorage.getItem('lang')==='ar')setLang('ar')}catch(e){}
-}
-</script>
+      try { if (localStorage.getItem('lang') === 'ar') setLang('ar') } catch (e) { }
+    }
+  </script>
 </body>
+
 </html>
